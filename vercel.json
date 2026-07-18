@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/assets/img/daya-snacks.jpg",
+      "destination": "https://menu.chirag-waghela.in",
+      "permanent": true
+    }
+  ]
+}
