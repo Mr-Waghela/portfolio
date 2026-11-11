@@ -23,13 +23,13 @@ const calculateExperience = (startDate) => {
 
 export const bannerData = {
   typeWriterText: [
+    "React.js",
+    "Javascript",
+    "Tailwind",
+    "SCSS",
     "HTML",
     "Css",
-    "SCSS",
-    "Tailwind",
-    "Javascript",
     "Vue 3",
-    "React.js",
     "Next.js",
     "Wordpress",
     "PHP",
