@@ -3,6 +3,7 @@ import { bannerData } from '../data/data'
 import SocialIcon from './SocialIcon';
 import React, { useState } from 'react';
 import axios from 'axios';
+import { trackEvent } from '../utils/analytics';
 
 //used https://formspree.io/
 const Contact = () => {
@@ -53,6 +54,7 @@ const Contact = () => {
             data: inputs,
         })
             .then((response) => {
+            trackEvent('contact_form_success', { form_id: 'contact-form' });
                 handleServerResponse(
                     true,
                     'Thank you, your message has been submitted.',

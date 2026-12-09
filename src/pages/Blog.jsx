@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import BlogHeader from "../components/BlogHeader";
-import blogData from "../data/blogs/index.cjs";
+import blogData from "../data/blogs";
+import { trackEvent } from "../utils/analytics";
 
 const siteUrl = "https://www.chirag-waghela.in";
 const blogUrl = `${siteUrl}/blogs`;
@@ -53,9 +54,41 @@ const updatePageMetadata = ({ title, description, canonical, image, robots, type
 };
 
 function BlogCard({ post }) {
+  const handleArticleClick = (event) => {
+    const articleUrl = event.currentTarget.href;
+    const parameters = {
+      article_title: post.title,
+      article_slug: post.slug,
+      article_url: articleUrl,
+    };
+
+    if (
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      trackEvent("blog_article_click", parameters);
+      return;
+    }
+
+    event.preventDefault();
+    let hasNavigated = false;
+    const navigateToArticle = () => {
+      if (!hasNavigated) {
+        hasNavigated = true;
+        window.location.assign(articleUrl);
+      }
+    };
+
+    trackEvent("blog_article_click", parameters, navigateToArticle);
+    window.setTimeout(navigateToArticle, 1100);
+  };
+
   return (
     <article className="min-w-0 border border-blog-line bg-white">
-      <a className="group flex h-full flex-col text-inherit no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blog-coral focus-visible:outline-offset-2" href={`/blogs/${post.slug}`}>
+      <a className="group flex h-full flex-col text-inherit no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blog-coral focus-visible:outline-offset-2" href={`/blogs/${post.slug}`} onClick={handleArticleClick}>
         <div className="aspect-video overflow-hidden bg-[#dce5e7]">
           <img
             src={post.coverImage}
@@ -96,6 +129,11 @@ function BlogIndex() {
       image: `${siteUrl}${blogData.posts[0]?.coverImage || "/assets/logos/v4.png"}`,
       robots: "index,follow",
       type: "website",
+    });
+    trackEvent("blog_page_view", {
+      page_title: "Blogs | Chirag Waghela",
+      page_path: window.location.pathname,
+      page_type: "blog_index",
     });
   }, []);
 
@@ -173,13 +211,21 @@ function BlogArticle({ post }) {
   const articleUrl = `${blogUrl}/${post.slug}`;
 
   useEffect(() => {
+    const pageTitle = `${post.title} | Chirag Waghela Blog`;
     updatePageMetadata({
-      title: `${post.title} | Chirag Waghela Blog`,
+      title: pageTitle,
       description: post.description,
       canonical: articleUrl,
       image: `${siteUrl}${post.coverImage}`,
       robots: post.index === false ? "noindex,follow" : "index,follow",
       type: "article",
+    });
+    trackEvent("blog_page_view", {
+      page_title: pageTitle,
+      page_path: window.location.pathname,
+      page_type: "blog_article",
+      article_title: post.title,
+      article_slug: post.slug,
     });
   }, [articleUrl, post]);
 
@@ -246,13 +292,19 @@ function BlogArticle({ post }) {
 
 function BlogNotFound() {
   useEffect(() => {
+    const pageTitle = "Article not found | Chirag Waghela Blog";
     updatePageMetadata({
-      title: "Article not found | Chirag Waghela Blog",
+      title: pageTitle,
       description: "This article could not be found. Browse all articles by Chirag Waghela.",
       canonical: blogUrl,
       image: `${siteUrl}/assets/logos/v4.png`,
       robots: "noindex,follow",
       type: "website",
+    });
+    trackEvent("blog_page_view", {
+      page_title: pageTitle,
+      page_path: window.location.pathname,
+      page_type: "blog_not_found",
     });
   }, []);
 

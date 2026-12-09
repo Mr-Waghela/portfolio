@@ -5,7 +5,13 @@ const siteUrl = "https://www.chirag-waghela.in";
 const projectRoot = path.resolve(__dirname, "..");
 const buildDirectory = path.join(projectRoot, "build");
 const templatePath = path.join(buildDirectory, "index.html");
-const blogData = require(path.join(projectRoot, "src", "data", "blogs", "index.cjs"));
+const blogDirectory = path.join(projectRoot, "src", "data", "blogs");
+const blogFiles = fs.readdirSync(blogDirectory).filter((file) => file.endsWith(".json")).sort();
+const blogData = {
+  posts: blogFiles.flatMap((file) =>
+    JSON.parse(fs.readFileSync(path.join(blogDirectory, file), "utf8"))
+  ),
+};
 
 function escapeHtml(value) {
   return String(value)
