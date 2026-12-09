@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import BlogHeader from "../components/BlogHeader";
+import Footer from "../components/Footer";
 import blogData from "../data/blogs";
 import { trackEvent } from "../utils/analytics";
 
@@ -323,10 +324,13 @@ function BlogNotFound() {
 }
 
 export default function Blog({ slug }) {
-  if (!slug) {
-    return <BlogIndex />;
-  }
-
   const post = blogData.posts.find((item) => item.slug === slug);
-  return post ? <BlogArticle post={post} /> : <BlogNotFound />;
+  const page = !slug ? <BlogIndex /> : post ? <BlogArticle post={post} /> : <BlogNotFound />;
+
+  return (
+    <>
+      {page}
+      <Footer />
+    </>
+  );
 }

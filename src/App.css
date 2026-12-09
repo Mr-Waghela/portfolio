@@ -114,9 +114,48 @@ footer {
     box-shadow: 0 3px 14px -4px #000;
 }
 
+.site-footer {
+    overflow-x: auto;
+    padding: 12px 24px;
+    text-align: left;
+}
+
+.site-footer__inner {
+    display: flex;
+    width: max-content;
+    min-width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 0 auto;
+    white-space: nowrap;
+}
+
 .footer-text {
+    flex: 0 0 auto;
+    margin: 0;
     font-size: 1.6rem;
     color: #000;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 1.6rem;
+    white-space: nowrap;
+}
+
+.footer-nav a {
+    color: #29353b;
+    font-size: 1.4rem;
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible {
+    color: #c94f35;
 }
 
 .mobile-menu {

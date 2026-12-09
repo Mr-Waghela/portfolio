@@ -86,9 +86,19 @@
     font-weight: 700;
 }
 
-.timeline-event-copy p:not(.timeline-event-thumbnail) {
+.experience-highlights {
+    margin: 1.2rem 0 0;
+    padding-left: 2rem;
+    color: #555;
     font-size: 16px;
-    padding-top: 20px;
+    line-height: 1.6;
+    list-style: disc;
+}
+
+.experience-highlights li {
+    margin-bottom: 0.8rem;
+    padding-left: 0.3rem;
+    list-style: disc;
 }
 
 .timeline-event-icon {

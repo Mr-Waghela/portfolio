@@ -6,6 +6,9 @@ const projectRoot = path.resolve(__dirname, "..");
 const buildDirectory = path.join(projectRoot, "build");
 const templatePath = path.join(buildDirectory, "index.html");
 const blogDirectory = path.join(projectRoot, "src", "data", "blogs");
+const trustPages = JSON.parse(
+  fs.readFileSync(path.join(projectRoot, "src", "data", "trustPages.json"), "utf8")
+);
 const blogFiles = fs.readdirSync(blogDirectory).filter((file) => file.endsWith(".json")).sort();
 const blogData = {
   posts: blogFiles.flatMap((file) =>
@@ -114,6 +117,15 @@ function toIsoDate(value) {
   return new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10);
 }
 
+function formatDisplayDate(value) {
+  return new Intl.DateTimeFormat("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC"
+  }).format(new Date(`${value}T00:00:00Z`));
+}
+
 function xmlEscape(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -130,6 +142,39 @@ function renderBlogHeader() {
       <a href="/" class="px-2.5 py-2.5 text-[1.1rem] font-bold uppercase tracking-[2px] text-blog-ink">Portfolio</a>
     </nav>
   </header>`;
+}
+
+function renderSiteFooter() {
+  return `<footer class="site-footer border-t border-blog-line bg-white">
+    <div class="site-footer__inner">
+      <nav class="footer-nav" aria-label="Site information">
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/financial-disclaimer">Financial Disclaimer</a>
+        <a href="/blogs">Blog</a>
+      </nav>
+      <p class="footer-text">&copy; ${new Date().getFullYear()} Chirag Waghela</p>
+    </div>
+  </footer>`;
+}
+
+function renderTrustPage(page) {
+  const sections = page.sections.map((section) => `<section>
+    <h2 class="mb-2 font-display text-[2.4rem] font-semibold text-blog-ink">${escapeHtml(section.heading)}</h2>
+    ${section.paragraphs.map((paragraph) => `<p class="mb-3">${escapeHtml(paragraph)}</p>`).join("")}
+  </section>`).join("");
+
+  return `<div class="min-h-screen bg-blog-paper font-lato text-base text-blog-ink">
+    <a class="fixed left-2 top-2 z-[10001] -translate-y-[150%] bg-blog-ink px-3.5 py-2.5 text-white focus:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blog-coral" href="#trust-content">Skip to content</a>
+    ${renderBlogHeader()}
+    <main class="mx-auto min-h-[65vh] w-full max-w-[900px] px-6 pb-16 pt-[112px] max-[600px]:px-[18px]" id="trust-content">
+      <h1 class="mb-3.5 font-display text-[4.8rem] font-semibold leading-tight max-[600px]:text-[3.8rem]">${escapeHtml(page.title)}</h1>
+      <p class="mb-8 text-[1.4rem] text-blog-muted">Last updated: ${escapeHtml(formatDisplayDate(page.lastUpdated))}</p>
+      <div class="space-y-8 text-[1.7rem] leading-[1.75] text-[#29353b]">${sections}</div>
+    </main>
+    ${renderSiteFooter()}
+  </div>`;
 }
 
 function renderBlogIndex() {
@@ -159,6 +204,7 @@ function renderBlogIndex() {
         <div class="mt-[26px] grid grid-cols-3 gap-5 max-[800px]:grid-cols-2 max-[600px]:grid-cols-1">${cards}</div>
       </section>
     </main>
+    ${renderSiteFooter()}
   </div>`;
 }
 
@@ -199,6 +245,7 @@ function renderBlogArticle(post) {
         <div class="mx-auto max-w-[740px] pb-[72px] text-[1.8rem] leading-[1.8] text-[#29353b] max-[600px]:text-[1.7rem]">${renderArticleBlocks(post.content)}</div>
       </article>
     </main>
+    ${renderSiteFooter()}
   </div>`;
 }
 
@@ -262,6 +309,35 @@ function main() {
   fs.mkdirSync(blogIndexDirectory, { recursive: true });
   fs.writeFileSync(path.join(blogIndexDirectory, "index.html"), blogIndexHtml);
 
+  for (const [slug, page] of Object.entries(trustPages)) {
+    const canonical = `${siteUrl}/${slug}`;
+    const html = preparePage({
+      title: `${page.title} | Chirag Waghela`,
+      description: page.description,
+      canonical,
+      image: `${siteUrl}/assets/logos/v4.png`,
+      type: "website",
+      robots: "index,follow",
+      rootContent: renderTrustPage(page),
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: page.title,
+        description: page.description,
+        url: canonical,
+        dateModified: toIsoDate(page.lastUpdated),
+        author: {
+          "@type": "Person",
+          name: "Chirag Waghela",
+          url: `${siteUrl}/`
+        }
+      }
+    });
+    const pageDirectory = path.join(buildDirectory, slug);
+    fs.mkdirSync(pageDirectory, { recursive: true });
+    fs.writeFileSync(path.join(pageDirectory, "index.html"), html);
+  }
+
   for (const post of blogData.posts) {
     const canonical = `${blogIndexUrl}/${post.slug}`;
     const publishedAt = toIsoDate(post.publishedAt);
@@ -302,6 +378,10 @@ function main() {
   const sitemapUrls = [
     { loc: `${siteUrl}/`, lastmod: new Date().toISOString().slice(0, 10) },
     { loc: blogIndexUrl, lastmod: new Date().toISOString().slice(0, 10) },
+    ...Object.keys(trustPages).map((slug) => ({
+      loc: `${siteUrl}/${slug}`,
+      lastmod: toIsoDate(trustPages[slug].lastUpdated)
+    })),
     ...indexablePosts.map((post) => ({
       loc: `${blogIndexUrl}/${post.slug}`,
       lastmod: toIsoDate(post.updatedAt || post.publishedAt)

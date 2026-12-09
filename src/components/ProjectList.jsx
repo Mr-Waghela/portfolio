@@ -4,9 +4,13 @@ const ProjectList = ({data}) => {
           <label className="timeline-event-icon"></label>
           <div className="timeline-event-copy">
               <p className="timeline-event-thumbnail">{data.period}</p>
-              <div className="job-title">{data.title}</div>
+              <div className="job-title">{data.jobTitle}</div>
               <div className="dash">{data.companyName}</div>
-              <p>{data.workDescription}</p>
+              <ul className="experience-highlights">
+                  {data.workHighlights.map((highlight) => (
+                      <li key={highlight}>{highlight}</li>
+                  ))}
+              </ul>
           </div>
       </li>
   )

@@ -1,0 +1,90 @@
+{
+  "privacy-policy": {
+    "title": "Privacy Policy",
+    "description": "How Chirag Waghela's portfolio and blog handle contact submissions, analytics, cookies, and advertising.",
+    "lastUpdated": "2026-12-09",
+    "sections": [
+      {
+        "heading": "Information you provide",
+        "paragraphs": [
+          "If you use the contact form, your email address and message are sent to Formspree so the message can be delivered. Please do not include information you do not want to share."
+        ]
+      },
+      {
+        "heading": "Analytics",
+        "paragraphs": [
+          "This site uses Google Tag Manager and Google Analytics 4 to understand visits and improve the site. Analytics may process page titles and paths, browser and device information, and interactions such as article views, outbound link clicks, resume downloads, and successful contact-form submissions.",
+          "The site's analytics events are designed not to send contact-form message contents or email addresses. Outbound link events may include the destination URL, link text, and domain."
+        ]
+      },
+      {
+        "heading": "Cookies and advertising",
+        "paragraphs": [
+          "Analytics and advertising services may use cookies or similar technologies, depending on their configuration and your choices.",
+          "If Google AdSense is enabled, Google and its partners may use cookies or advertising identifiers to serve and measure ads, including personalized ads where permitted. You can manage Google's advertising personalization at https://adssettings.google.com/."
+        ]
+      },
+      {
+        "heading": "Service providers",
+        "paragraphs": [
+          "The site is hosted by Vercel, contact-form submissions are handled by Formspree, and analytics and any enabled advertising are provided by Google. These providers process information as needed to provide their services and are governed by their own privacy terms. Google's privacy policy is available at https://policies.google.com/privacy."
+        ]
+      },
+      {
+        "heading": "Your choices and requests",
+        "paragraphs": [
+          "You can control cookies through your browser settings. Depending on your location, additional consent choices may be available or required for analytics and advertising. To ask about information you have submitted through the contact form, email chirag.waghela7594@gmail.com."
+        ]
+      },
+      {
+        "heading": "Data retention and security",
+        "paragraphs": [
+          "Information is retained by the relevant service providers for as long as needed to provide their services, meet legal obligations, and protect the site. No internet transmission or storage method can be guaranteed completely secure."
+        ]
+      },
+      {
+        "heading": "Children",
+        "paragraphs": [
+          "This site is not directed to children, and I do not knowingly collect personal information from children."
+        ]
+      },
+      {
+        "heading": "Changes to this policy",
+        "paragraphs": [
+          "This policy may be updated when site features or legal requirements change. The latest revision date appears at the top of this page."
+        ]
+      }
+    ]
+  },
+  "financial-disclaimer": {
+    "title": "Financial Disclaimer",
+    "description": "Important information about financial topics, forecasts, gold prices, and investment decisions discussed on this site.",
+    "lastUpdated": "2026-12-09",
+    "sections": [
+      {
+        "heading": "Informational content only",
+        "paragraphs": [
+          "Articles discussing gold prices, markets, forecasts, banks, or other financial topics are provided for general educational and informational purposes only. They are not financial, investment, tax, or legal advice, and are not a recommendation to buy, sell, or hold any asset."
+        ]
+      },
+      {
+        "heading": "Forecasts and sources",
+        "paragraphs": [
+          "Forecasts and opinions attributed to banks or other organizations reflect information available when an article was prepared. They can change, may be inaccurate, and are not guarantees of future prices or returns. Check the original source and its publication date before relying on a forecast."
+        ]
+      },
+      {
+        "heading": "Your decisions",
+        "paragraphs": [
+          "Financial decisions depend on individual circumstances and involve risk. Consider seeking advice from a qualified, appropriately licensed professional before making a decision. You are responsible for independently verifying information and assessing whether a decision is suitable for you."
+        ]
+      },
+      {
+        "heading": "No professional relationship",
+        "paragraphs": [
+          "Reading this site or contacting its author does not create an adviser-client or other professional relationship."
+        ]
+      }
+    ]
+  }
+}

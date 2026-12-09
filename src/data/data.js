@@ -20,7 +20,6 @@ const calculateExperience = (startDate) => {
   return experience;
 };
 
-
 export const bannerData = {
   typeWriterText: [
     "React.js",
@@ -73,30 +72,44 @@ export const experience = {
       period: "May 2024 - Present",
       jobTitle: "Senior Application Developer",
       companyName: "IBM",
-      workDescription:
-        "Currently working at IBM on a project for Mahindra and Mahindra Finance to develop a customer-centric finance application. The app enables users to access various financial services (such as loans, investments, etc.) and apply for specific features. It includes user-specific authentication and integrates payment gateways like Camspay and PayU for seamless transactions. My role involves overseeing the integration of these features while ensuring security and scalability of the platform. In my current position as a Senior Application Developer, my responsibilities encompass a diverse range of tasks. These include active participation in client-side project, providing guidance and mentorship to junior team members, conducting thorough code reviews, and actively contributing to coding tasks. Moreover, I am heavily involved in the development of Finance Web App, utilizing technologies such as React 18, Redux, Redux Saga, Sass, Material UI etc.",
+      workHighlights: [
+        "Currently building a single sign-on portal for Safran, designed to provide one login for access to portals across its sister companies.",
+        "Also developing new portals for Safran's sister companies.",
+        "The portal supports order placement and tracking, quote requests, and service-request creation and tracking.",
+        "Tech stack: React, TypeScript, Context API, and Drupal CMS.",
+        "Previously worked on a customer-centric finance application for Mahindra and Mahindra Finance, supporting loan and investment services, user-specific authentication, and Camspay and PayU payment integrations.",
+        "Oversaw feature integrations with a focus on security and scalability; also contributed to development, mentored junior team members, and conducted code reviews.",
+        "Mahindra Finance web app stack: React 18, Redux, Redux Saga, Sass, and Material UI.",
+      ],
     },
     {
       period: "September 2023 - May 2024",
       jobTitle: "Sr. SDE",
       companyName: "Wohlig Transformation Pvt Ltd",
-      workDescription:
-        "In my current position as a Senior Software Development Engineer (Sr. SDE), my responsibilities encompass a diverse range of tasks. These include active participation in various client-side projects, providing guidance and mentorship to junior team members, conducting thorough code reviews, and actively contributing to coding tasks. Moreover, I am heavily involved in the development of internal dashboards, utilizing technologies such as Vue 3 and Bootstrap. Additionally, I handle the integration of APIs to ensure seamless functionality within our projects.",
+      workHighlights: [
+        "Participated in client-side projects, contributing code, reviewing work, and mentoring junior team members.",
+        "Developed internal dashboards using Vue 3 and Bootstrap.",
+        "Integrated APIs to support project functionality.",
+      ],
     },
     {
       period: "January 2019 - September 2023",
       jobTitle: "UI Developer",
       companyName: "Media.net",
-      workDescription:
-        "In my role as a UI developer, I have collaborated closely with business developers to manage daily tasks and ensure project delivery. I have also provided mentorship and coaching to junior developers. One of my key responsibilities has been the development of multiple mobile-responsive websites using the Wordpress platform. Additionally, I have worked with high-value clients to implement new features and meet their requirements on a weekly basis, utilizing technologies such as Vue.js, SCSS, Tailwind, and Blade within the Wordpress CMS.",
+      workHighlights: [
+        "Collaborated with business developers on daily tasks and project delivery, and mentored junior developers.",
+        "Built mobile-responsive websites using WordPress.",
+        "Implemented client requirements using Vue.js, SCSS, Tailwind, and Blade within the WordPress CMS.",
+      ],
     },
-    {
-      period: "October 2018 - December 2018",
-      jobTitle: "Frontend Developer",
-      companyName: "Nevon Solutions",
-      workDescription:
-        "Throughout my experience, I have successfully completed numerous projects that involved using HTML/CSS templates integrated with ASP.net.",
-    },
+    // {
+    //   period: "October 2018 - December 2018",
+    //   jobTitle: "Frontend Developer",
+    //   companyName: "Nevon Solutions",
+    //   workHighlights: [
+    //     "Completed projects integrating HTML/CSS templates with ASP.NET.",
+    //   ],
+    // },
   ],
 };
 
@@ -117,13 +130,13 @@ export const projects = {
       desc: "ClassNameic Nostalgic desktop game ",
       tech: "HTML / CSS / Vanilla JS",
     },
-    {
-      url: "https://mr-waghela.github.io/dynamic-chart/",
-      img: "assets/img/projects/dynamic-chart.png",
-      name: "Real time graph",
-      desc: "Live Stock price change of IBM share using API",
-      tech: "HTML / CSS / Chart.js",
-    },
+    // {
+    //   url: "https://mr-waghela.github.io/dynamic-chart/",
+    //   img: "assets/img/projects/dynamic-chart.png",
+    //   name: "Real time graph",
+    //   desc: "Live Stock price change of IBM share using API",
+    //   tech: "HTML / CSS / Chart.js",
+    // },
     {
       url: "https://mr-waghela.github.io/Web-quiz/",
       img: "assets/img/projects/web-quiz.png",

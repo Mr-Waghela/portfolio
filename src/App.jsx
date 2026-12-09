@@ -1,5 +1,6 @@
 import Home from "./pages/Home";
 import Blog from "./pages/Blog";
+import TrustPage from "./pages/TrustPage";
 import { useEffect, useLayoutEffect } from "react";
 import { trackEvent } from "./utils/analytics";
 
@@ -57,6 +58,10 @@ function App() {
   if (path.startsWith("/blogs/")) {
     const slug = path.slice("/blogs/".length).split("/")[0];
     return <Blog slug={slug} />;
+  }
+
+  if (path === "/privacy-policy" || path === "/financial-disclaimer") {
+    return <TrustPage slug={path.slice(1)} />;
   }
 
   return <Home />;
