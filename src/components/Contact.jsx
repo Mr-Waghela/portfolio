@@ -1,5 +1,5 @@
 import '../styles/Contact.css'
-import { bannerData } from '../data'
+import { bannerData } from '../data/data'
 import SocialIcon from './SocialIcon';
 import React, { useState } from 'react';
 import axios from 'axios';

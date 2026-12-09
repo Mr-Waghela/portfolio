@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="62" y1="35" x2="1140" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142437"/>
+      <stop offset="1" stop-color="#09131F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="736" y1="142" x2="1058" y2="502" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7A0"/>
+      <stop offset=".48" stop-color="#E9B94F"/>
+      <stop offset="1" stop-color="#B87528"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="806" y1="203" x2="1017" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1BD"/>
+      <stop offset="1" stop-color="#D79831"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#A8B9C9" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="shadow" x="689" y="106" width="482" height="481" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+  <circle cx="934" cy="352" r="172" fill="#E8B34A" fill-opacity=".16" filter="url(#shadow)"/>
+  <path d="M0 519c170-54 314-55 445-6 133 50 245 68 364 30 134-43 255-47 391 11v76H0v-111Z" fill="#142E3B"/>
+
+  <rect x="76" y="76" width="143" height="36" rx="18" fill="#263B45"/>
+  <circle cx="98" cy="94" r="5" fill="#F2C45E"/>
+  <text x="114" y="100" fill="#F7D989" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.7">INDIAN MARKETS</text>
+  <text x="76" y="200" fill="#F7F5EF" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Gold in India:</text>
+  <text x="76" y="258" fill="#F7F5EF" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1">what comes next?</text>
+  <rect x="78" y="285" width="104" height="5" rx="2.5" fill="#E8B34A"/>
+  <text x="78" y="335" fill="#B8C6D0" font-family="Arial,sans-serif" font-size="19">Global bank targets meet</text>
+  <text x="78" y="364" fill="#B8C6D0" font-family="Arial,sans-serif" font-size="19">the rupee, duties and local rates.</text>
+
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">
+    <rect x="78" y="414" width="126" height="38" rx="19" fill="#263B45"/>
+    <text x="98" y="438" fill="#E9C365">USD / OUNCE</text>
+    <rect x="216" y="414" width="126" height="38" rx="19" fill="#263B45"/>
+    <text x="238" y="438" fill="#E9C365">INR / 10 G</text>
+  </g>
+  <text x="78" y="548" fill="#8298A6" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.4">FORECASTS ARE SCENARIOS, NOT PROMISES</text>
+
+  <rect x="605" y="77" width="521" height="476" rx="24" fill="#1C3041" stroke="#466071" stroke-opacity=".65"/>
+  <text x="643" y="118" fill="#C5D0D5" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">GLOBAL OUTLOOK</text>
+  <text x="1088" y="118" text-anchor="end" fill="#8EA2AE" font-family="Arial,sans-serif" font-size="13">2027 / VOLATILE</text>
+
+  <path d="M646 386h438" stroke="#6D8290" stroke-opacity=".45"/>
+  <path d="M646 339h438M646 292h438M646 245h438" stroke="#6D8290" stroke-opacity=".22" stroke-dasharray="4 8"/>
+  <path d="m658 349 64-26 56 15 65-61 61 24 68-72 60 22 51-47" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m1024 204 40-30 4 43" stroke="#F0CA6D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="722" cy="323" r="6" fill="#F7D989"/>
+  <circle cx="843" cy="338" r="6" fill="#F7D989"/>
+  <circle cx="904" cy="301" r="6" fill="#F7D989"/>
+  <circle cx="972" cy="229" r="6" fill="#F7D989"/>
+
+  <text x="646" y="424" fill="#91A4AE" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">INDIA'S PRICE ALSO MOVES WITH THE RUPEE</text>
+  <rect x="646" y="442" width="438" height="70" rx="14" fill="#132434" stroke="#3B5261"/>
+  <circle cx="684" cy="477" r="20" fill="url(#coin)"/>
+  <circle cx="684" cy="477" r="15" stroke="#9D651F" stroke-opacity=".7"/>
+  <text x="684" y="484" text-anchor="middle" fill="#6F471A" font-family="Arial,sans-serif" font-size="18" font-weight="700">INR</text>
+  <text x="720" y="472" fill="#EEF1EF" font-family="Arial,sans-serif" font-size="14" font-weight="700">USD gold + exchange rate</text>
+  <text x="720" y="492" fill="#9EAFB7" font-family="Arial,sans-serif" font-size="12">Duties and local costs matter too</text>
+
+  <ellipse cx="955" cy="557" rx="104" ry="15" fill="#050A10" fill-opacity=".38"/>
+  <path d="m858 462 102-30 102 30-102 34-102-34Z" fill="#F3D178"/>
+  <path d="m858 462 102 34v54l-102-36v-52Z" fill="#C88D32"/>
+  <path d="m960 496 102-34v52l-102 36v-54Z" fill="url(#gold)"/>
+  <path d="m879 466 81-24 80 24-80 27-81-27Z" fill="url(#coin)" stroke="#FFF0BE" stroke-opacity=".55"/>
+  <path d="M900 465c14-10 29-10 41 0m0 0c-12 11-27 11-41 0Z" stroke="#A86F25" stroke-width="2"/>
+</svg>

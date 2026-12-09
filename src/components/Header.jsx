@@ -26,13 +26,19 @@ const Header = () => {
       });
     });
 
-    nav.find("a").on("click", function () {
-      var $el = $(this),
-        id = $el.attr("href");
+    nav.find('a[href^="#"]').on("click", function (event) {
+      var id = $(this).attr("href"),
+        target = $(id);
+
+      if (!target.length) {
+        return;
+      }
+
+      event.preventDefault();
 
       $("html, body").animate(
         {
-          scrollTop: $(id).offset().top - nav_height + 2,
+          scrollTop: target.offset().top - nav_height + 2,
         },
         600
       );
@@ -68,6 +74,7 @@ const Header = () => {
               <a href="#experience">experience</a>
               <a href="#projects">projects</a>
               <a href="#contact">contact</a>
+              <a href="/blogs">blog</a>
             </div>
           </div>
           <div className="logo-wrap">
@@ -87,6 +94,9 @@ const Header = () => {
             </li>
             <li>
               <a href="#contact">contact</a>
+            </li>
+            <li>
+              <a href="/blogs">blog</a>
             </li>
           </ul>
         </nav>

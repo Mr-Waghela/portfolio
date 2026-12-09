@@ -8,6 +8,7 @@ import Contact from "../components/Contact";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
+import "../App.css";
 
 const Home = () => {
   useEffect(() => {
@@ -19,15 +20,17 @@ const Home = () => {
   }, []);
 
   return (
-    <>
+    <div className="portfolio-page">
       <Loader />
       <Header />
-      <Banner />
-      <About />
-      <Experience />
-      <Projects />
-      <Contact />
-    </>
+      <main id="main-content">
+        <Banner />
+        <About />
+        <Experience />
+        <Projects />
+        <Contact />
+      </main>
+    </div>
   );
 };
 
