@@ -5,7 +5,7 @@ const siteUrl = "https://www.chirag-waghela.in";
 const projectRoot = path.resolve(__dirname, "..");
 const buildDirectory = path.join(projectRoot, "build");
 const templatePath = path.join(buildDirectory, "index.html");
-const blogData = require(path.join(projectRoot, "src", "data", "blogs"));
+const blogData = require(path.join(projectRoot, "src", "data", "blogs", "index.cjs"));
 
 function escapeHtml(value) {
   return String(value)

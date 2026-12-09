@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import BlogHeader from "../components/BlogHeader";
-const blogData = require("../data/blogs");
+import blogData from "../data/blogs/index.cjs";
 
 const siteUrl = "https://www.chirag-waghela.in";
 const blogUrl = `${siteUrl}/blogs`;
