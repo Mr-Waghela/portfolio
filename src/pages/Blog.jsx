@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import BlogHeader from "../components/BlogHeader";
-import blogData from "../data/blogs";
+const blogData = require("../data/blogs");
 
 const siteUrl = "https://www.chirag-waghela.in";
 const blogUrl = `${siteUrl}/blogs`;
@@ -82,7 +82,7 @@ function BlogCard({ post }) {
 function BlogIndex() {
   const [query, setQuery] = useState("");
   const normalizedQuery = query.trim().toLowerCase();
-  const posts = blogData.posts.filter((post) => {
+  const filteredPosts = blogData.posts.filter((post) => {
     const searchable = [post.title, post.description, ...post.tags].join(" ").toLowerCase();
     return searchable.includes(normalizedQuery);
   });
@@ -133,13 +133,13 @@ function BlogIndex() {
           </div>
 
           <p className="mb-3.5 mt-[26px] min-h-6 text-[1.4rem] text-blog-muted" aria-live="polite" aria-atomic="true">
-            {posts.length} {posts.length === 1 ? "article" : "articles"}
+            {filteredPosts.length} {filteredPosts.length === 1 ? "article" : "articles"}
             {normalizedQuery ? " found" : ""}
           </p>
 
-          {posts.length > 0 ? (
+          {filteredPosts.length > 0 ? (
             <div className="grid grid-cols-3 gap-5 max-[800px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-4">
-              {posts.map((post) => <BlogCard key={post.slug} post={post} />)}
+              {filteredPosts.map((post) => <BlogCard key={post.slug} post={post} />)}
             </div>
           ) : (
             <p className="border-t border-blog-line py-[34px] text-blog-muted">No articles match that search. Try another word.</p>

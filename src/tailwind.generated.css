@@ -1040,12 +1040,12 @@ video {
   padding: 0px;
 }
 
-.p-5 {
-  padding: 1.25rem;
-}
-
 .p-4 {
   padding: 1rem;
+}
+
+.p-5 {
+  padding: 1.25rem;
 }
 
 .px-1\.5 {
@@ -1146,6 +1146,10 @@ video {
   padding-top: 34px;
 }
 
+.font-code {
+  font-family: Source Code Pro, monospace;
+}
+
 .font-display {
   font-family: Playfair Display, Georgia, serif;
 }
@@ -1156,10 +1160,6 @@ video {
 
 .font-sans {
   font-family: Open Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
-}
-
-.font-code {
-  font-family: Source Code Pro, monospace;
 }
 
 .text-\[1\.1rem\] {
