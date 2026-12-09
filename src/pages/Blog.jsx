@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import BlogHeader from "../components/BlogHeader";
-import blogData from "../data/blogs.json";
+import blogData from "../data/blogs";
 
 const siteUrl = "https://www.chirag-waghela.in";
 const blogUrl = `${siteUrl}/blogs`;
@@ -154,6 +154,9 @@ function renderContentBlock(block, index) {
   if (block.type === "link") {
     if (!/^https:\/\/[^\s"'<>]+$/i.test(block.url)) return null;
     return <p className="mb-6" key={`link-${index}`}><a className="text-blog-blue underline underline-offset-4 hover:text-blog-coral" href={block.url} target="_blank" rel="noreferrer noopener">{block.text}</a></p>;
+  }
+  if (block.type === "code") {
+    return <pre className="mb-7 overflow-x-auto rounded-sm bg-blog-ink p-4 font-code text-[1.4rem] leading-relaxed text-white" key={`code-${index}`}><code>{block.text}</code></pre>;
   }
   if (block.type === "heading") {
     const id = block.text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

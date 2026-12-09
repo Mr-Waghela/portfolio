@@ -34,7 +34,7 @@ Portfolio and blog styling uses Tailwind CSS. The development and production scr
 | `src/pages/Blog.jsx` | Blog index, shared article template, and not-found view. |
 | `src/components/` | Header, banner, about, experience, projects, contact, and supporting components. |
 | `src/data.js` | Portfolio text, experience history, project details, and social links. |
-| `src/data/blogs.json` | Blog posts rendered by the shared article template. |
+| `src/data/blogs/` | Category-specific blog JSON files and their shared data aggregator. |
 | `scripts/generate-blog-pages.js` | Generates static blog HTML pages, metadata, structured data, and sitemap during builds. |
 | `tailwind.config.js` | Tailwind content paths, project colors, and font families. |
 | `src/tailwind.input.css` | Tailwind directives used to generate `src/tailwind.generated.css`. |
@@ -46,9 +46,9 @@ Portfolio and blog styling uses Tailwind CSS. The development and production scr
 
 Edit `src/data.js` to update the introduction, experience timeline, project cards, typewriter text, and social links. Add or replace static images and the resume under `public/assets/`, then update the corresponding asset paths in the source.
 
-To add a blog post, add an object to `src/data/blogs.json`. Each post needs a unique lowercase, hyphenated `slug`, `title`, `description`, `publishedAt`, `author`, `tags`, `coverImage`, `coverImageAlt`, and `content`. Content blocks support `paragraph`, `heading`, and `list` types. The blog index and all article pages use the same React layout; running `npm run build` generates `/blogs/` and `/blogs/<slug>/` static HTML pages from the JSON.
+To add a blog post, add it to the category-specific JSON file under `src/data/blogs/`. Use `indian-news.json` for India-focused stories and `luxury.json` for luxury and watch stories. Each file contains an array of posts. Import the new category file in `src/data/blogs/index.js` and include its posts in the exported `posts` array. Each post needs a unique lowercase, hyphenated `slug`, `title`, `description`, `publishedAt`, `author`, `tags`, `coverImage`, `coverImageAlt`, and `content`. Content blocks support `paragraph`, `heading`, `list`, `link`, and `code` types. The blog index and all article pages use the same React layout; running `npm run build` generates `/blogs/` and `/blogs/<slug>/` static HTML pages from the aggregated JSON.
 
-The included articles are samples and have `"index": false`; they display a Sample label, are marked `noindex`, and are omitted from the sitemap. Replace the sample content and set `"index": true` when a post is ready to publish. The build generates unique page titles, descriptions, canonical and social metadata, BlogPosting structured data, `sitemap.xml`, and a sitemap reference in `robots.txt`. The canonical site origin is configured in `src/pages/Blog.jsx` and `scripts/generate-blog-pages.js`; update both if the production domain changes.
+Set `"index": false` on a draft or sample article to display a Sample label, mark it `noindex`, and omit it from the sitemap. Set `"index": true` when it is ready to publish. The build generates unique page titles, descriptions, canonical and social metadata, BlogPosting structured data, `sitemap.xml`, and a sitemap reference in `robots.txt`. The canonical site origin is configured in `src/pages/Blog.jsx` and `scripts/generate-blog-pages.js`; update both if the production domain changes.
 
 Blog pages include semantic landmarks, a skip link, keyboard-visible focus, labeled search, announced search results, descriptive image text, and reduced-motion handling.
 

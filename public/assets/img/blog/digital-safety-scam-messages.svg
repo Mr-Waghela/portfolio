@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="63" y1="52" x2="1137" y2="622" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FAF8"/>
+      <stop offset="1" stop-color="#E6F0EF"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="752" y1="92" x2="1009" y2="555" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243B48"/>
+      <stop offset="1" stop-color="#14252F"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="1018" y1="213" x2="1146" y2="369" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48B99F"/>
+      <stop offset="1" stop-color="#258A79"/>
+    </linearGradient>
+    <filter id="shadow" x="683" y="55" width="452" height="551" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <circle cx="1031" cy="302" r="205" fill="#B6DDD2" fill-opacity=".45"/>
+  <circle cx="1031" cy="302" r="155" stroke="#67B8A7" stroke-opacity=".3" stroke-width="2" stroke-dasharray="7 12"/>
+  <path d="M0 510c190-73 334-57 482 7 126 54 237 73 366 25 131-49 225-35 352 22v66H0v-120Z" fill="#DCEBE8"/>
+
+  <rect x="76" y="74" width="154" height="36" rx="18" fill="#D9EFEB"/>
+  <circle cx="97" cy="92" r="5" fill="#238D7A"/>
+  <text x="112" y="98" fill="#236A61" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.7">DIGITAL SAFETY</text>
+  <text x="76" y="198" fill="#172D35" font-family="Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="-1.2">Pause before</text>
+  <text x="76" y="255" fill="#172D35" font-family="Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="-1.2">you tap.</text>
+  <rect x="78" y="281" width="105" height="5" rx="2.5" fill="#D46B4C"/>
+  <text x="78" y="328" fill="#4F6469" font-family="Arial,sans-serif" font-size="19">Spot pressure tactics.</text>
+  <text x="78" y="357" fill="#4F6469" font-family="Arial,sans-serif" font-size="19">Verify the request safely.</text>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="78" y="403" width="290" height="52" rx="13" fill="#FFFFFF" stroke="#D4E1DE"/>
+    <circle cx="104" cy="429" r="13" fill="#FCE6DF"/>
+    <path d="M104 422v9m0 4h.01" stroke="#B6533C" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="128" y="434" fill="#354C52" font-size="16" font-weight="600">Urgency is a warning sign</text>
+    <rect x="78" y="468" width="290" height="52" rx="13" fill="#FFFFFF" stroke="#D4E1DE"/>
+    <circle cx="104" cy="494" r="13" fill="#DDF1E9"/>
+    <path d="m98 494 4 4 8-9" stroke="#238D7A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="128" y="499" fill="#354C52" font-size="16" font-weight="600">Check through a trusted source</text>
+  </g>
+
+  <ellipse cx="872" cy="548" rx="162" ry="25" fill="#68877F" fill-opacity=".18" filter="url(#shadow)"/>
+  <rect x="733" y="70" width="280" height="474" rx="39" fill="url(#phone)" stroke="#344E5B" stroke-width="3"/>
+  <rect x="747" y="111" width="252" height="414" rx="25" fill="#F7FAF9"/>
+  <rect x="829" y="86" width="88" height="10" rx="5" fill="#607784"/>
+  <text x="770" y="143" fill="#52676C" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">MESSAGES</text>
+  <circle cx="968" cy="139" r="5" fill="#D46B4C"/>
+
+  <rect x="765" y="167" width="211" height="135" rx="16" fill="#FFFFFF" stroke="#DCE6E3"/>
+  <text x="782" y="194" fill="#263B41" font-family="Arial,sans-serif" font-size="15" font-weight="700">Delivery update</text>
+  <text x="782" y="222" fill="#56686C" font-family="Arial,sans-serif" font-size="13">Your parcel is on hold.</text>
+  <text x="782" y="243" fill="#56686C" font-family="Arial,sans-serif" font-size="13">Pay a small fee in 10 minutes</text>
+  <text x="782" y="264" fill="#56686C" font-family="Arial,sans-serif" font-size="13">or it will be returned.</text>
+  <rect x="782" y="276" width="128" height="13" rx="6.5" fill="#F6D6CD"/>
+  <text x="789" y="286" fill="#A74732" font-family="Arial,sans-serif" font-size="9" font-weight="700">UNEXPECTED PAYMENT LINK</text>
+
+  <rect x="765" y="319" width="211" height="76" rx="16" fill="#E8F3F0"/>
+  <circle cx="792" cy="345" r="11" fill="#D9EFEB"/>
+  <path d="M787 345h10m-5-5v10" stroke="#238D7A" stroke-width="2" stroke-linecap="round"/>
+  <text x="813" y="348" fill="#2C514D" font-family="Arial,sans-serif" font-size="13" font-weight="700">Pause and verify</text>
+  <text x="782" y="375" fill="#52676C" font-family="Arial,sans-serif" font-size="12">Open the official delivery app yourself.</text>
+
+  <path d="M875 419c0-22 18-40 40-40s40 18 40 40v27c0 34-23 60-40 68-17-8-40-34-40-68v-27Z" fill="url(#shield)" stroke="#F7FAF9" stroke-width="7"/>
+  <path d="m899 444 12 12 22-25" stroke="#F7FFFC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1080" cy="206" r="49" fill="#FFFFFF" stroke="#D4E5E0" stroke-width="2"/>
+  <path d="M1059 206h42m-11-11 11 11-11 11" stroke="#248D7C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1062" y="278" fill="#3D6661" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">VERIFY</text>
+</svg>

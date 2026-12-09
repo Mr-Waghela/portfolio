@@ -5,7 +5,7 @@ const siteUrl = "https://www.chirag-waghela.in";
 const projectRoot = path.resolve(__dirname, "..");
 const buildDirectory = path.join(projectRoot, "build");
 const templatePath = path.join(buildDirectory, "index.html");
-const blogData = require(path.join(projectRoot, "src", "data", "blogs.json"));
+const blogData = require(path.join(projectRoot, "src", "data", "blogs"));
 
 function escapeHtml(value) {
   return String(value)
@@ -161,6 +161,9 @@ function renderArticleBlocks(blocks) {
     if (block.type === "link") {
       if (!/^https:\/\/[^\s"'<>]+$/i.test(block.url)) return "";
       return `<p class="mb-6"><a class="text-blog-blue underline underline-offset-4 hover:text-blog-coral" href="${escapeHtml(block.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(block.text)}</a></p>`;
+    }
+    if (block.type === "code") {
+      return `<pre class="mb-7 overflow-x-auto rounded-sm bg-blog-ink p-4 font-code text-[1.4rem] leading-relaxed text-white"><code>${escapeHtml(block.text)}</code></pre>`;
     }
     if (block.type === "heading") {
       const id = block.text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

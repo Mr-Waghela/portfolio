@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "indian-watches-in-the-spotlight-hmt-microbrands",
+    "title": "Indian Watches in the Spotlight: HMT, Ajwain and New Microbrands",
+    "description": "From HMT's Kannadiga collection to independent makers like Ajwain and Bangalore Watch Company, discover why Indian watchmaking is drawing fresh attention.",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "author": "Chirag Waghela",
+    "tags": ["Luxury", "Indian Watches", "Watchmaking"],
+    "coverImage": "/assets/img/blog/indian-watches-in-spotlight.svg",
+    "coverImageAlt": "A detailed Indian-inspired watch dial with a small skyline and a second independent watch silhouette",
+    "index": true,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Indian watches are getting attention for reasons beyond nostalgia. In 2026, coverage has highlighted the renewed demand for HMT, designs that bring regional identity onto the dial, and independent makers building watches around distinctly Indian stories. This is not one uniform luxury segment: the scene ranges from accessible heritage pieces to premium, small-run mechanical watches."
+      },
+      {
+        "type": "heading",
+        "text": "HMT's Kannadiga collection puts local identity on the dial"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hindustan Machine Tools introduced its Kannadiga collection around Karnataka Rajyotsava on November 1, 2026. The Hindu reported that the designs use Kannada numerals, the Gandabherunda emblem, Karnataka's yellow-and-red colours, and the collection name in Kannada. The launch was reported at about Rs 3,500 for a strap model and Rs 3,600 for a chain model; these are launch prices, not a guarantee of current stock or pricing."
+      },
+      {
+        "type": "paragraph",
+        "text": "The collection's reception is part of a larger HMT revival story. The Hindu reported on November 26 that more than 3,000 Kannadiga watches were sold across November 2 and 3. HMT's demand survey indicated interest above one lakh watches a month, while the company was then assembling about 10,000 a month. Officials said capacity had been increased to 13,000 and a new unit was planned, with a stated goal of reaching 25,000 monthly units by mid-2027. Those are reported plans and survey demand, not completed production or confirmed sales."
+      },
+      {
+        "type": "paragraph",
+        "text": "What makes this release interesting is how clearly it connects product design with place. Kannada numerals and regional symbols give the watch a story that a generic dial cannot. HMT's wider appeal also draws on decades of familiarity, though popularity can make specific models difficult to find. Check the official seller for availability rather than assuming a sold-out model will be restocked."
+      },
+      {
+        "type": "heading",
+        "text": "Independent watchmakers are telling smaller, more specific stories"
+      },
+      {
+        "type": "paragraph",
+        "text": "The independent microbrand scene takes a different approach. A September 2026 feature in The Hindu described Indian makers drawing on art, history and memory. It reported that Ajwain Watches worked with the Indian Air Force on the IAF Kshitij, a formal presentation watch with a titanium case and GMT functionality. The article specifically noted that the piece was conceived as a gift, not as equipment for pilots. That distinction is a useful reminder to look beyond military styling when assessing what a watch is actually designed to do."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bangalore Watch Company is another homegrown independent name. A NewsVoir announcement distributed by ANI said the brand would make its debut at Geneva Watch Days 2026. International event participation brings visibility, but it does not by itself prove a brand's quality, production scale or long-term service support; those are separate things buyers should check."
+      },
+      {
+        "type": "heading",
+        "text": "Indian watchmaking is not one price point"
+      },
+      {
+        "type": "paragraph",
+        "text": "Calling every Indian-made watch a luxury watch would blur important differences. HMT's Kannadiga launch sat at an accessible price, while independent brands may offer more specialised designs and mechanical complications at higher prices. The useful comparison is not only the label or price: consider the movement, finishing, materials, warranty, service access and whether the brand can supply parts in the future."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before buying a homegrown watch"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Confirm whether the movement is quartz or mechanical, who supplies it, and where it can be serviced.",
+          "Read the warranty terms and ask how repairs, spare parts and shipping are handled.",
+          "Check the case material, crystal, water-resistance rating and whether the rating suits your use.",
+          "Treat limited-edition claims and restock dates as time-sensitive; verify them with the brand's own sales channel.",
+          "Compare the full price with the specification and after-sales support, not just the story or dial design."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The recent spotlight on Indian watches is being driven by different things: HMT's collector interest and regional designs, and independent makers' more focused storytelling. Whether you want an affordable everyday watch or a more specialised piece, India's watch scene is worth exploring on its own merits - while checking availability, specifications and service support before you buy."
+      },
+      {
+        "type": "heading",
+        "text": "Sources"
+      },
+      {
+        "type": "link",
+        "text": "The Hindu: HMT brings out new Kannadiga watch collection for Karnataka (November 1, 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/hmt-brings-out-new-kannadiga-watch-collection-for-karnataka/article71650541.ece"
+      },
+      {
+        "type": "link",
+        "text": "The Hindu: HMT plans to augment production amid demand spike (November 26, 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/hmt-plans-to-augment-production-amid-demand-spike-for-its-watches/article71721178.ece"
+      },
+      {
+        "type": "link",
+        "text": "The Hindu: From fighter jets to sweet-shop clocks - the rise of India's watch microbrands (September 12, 2026)",
+        "url": "https://www.thehindu.com/life-and-style/luxury/from-fighter-jets-to-sweet-shop-clocks-the-rise-of-indias-watch-microbrands/article71445477.ece"
+      },
+      {
+        "type": "link",
+        "text": "ANI/NewsVoir announcement: Bangalore Watch Company at Geneva Watch Days 2026 (September 2, 2026)",
+        "url": "https://www.aninews.in/news/business/bangalore-watch-company-debuts-at-geneva-watch-days20260902110524/"
+      }
+    ]
+  }
+]

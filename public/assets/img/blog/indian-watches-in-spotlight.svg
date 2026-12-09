@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="62" y1="40" x2="1128" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172635"/>
+      <stop offset="1" stop-color="#09131A"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="798" y1="93" x2="1048" y2="525" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6E0E2"/>
+      <stop offset=".48" stop-color="#788C92"/>
+      <stop offset="1" stop-color="#34484F"/>
+    </linearGradient>
+    <linearGradient id="dial" x1="807" y1="184" x2="1017" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3E9D1"/>
+      <stop offset="1" stop-color="#D6C6A4"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="1024" y1="235" x2="1130" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1D28B"/>
+      <stop offset="1" stop-color="#B88643"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#C4D0D3" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="shadow" x="735" y="106" width="447" height="468" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+  <circle cx="942" cy="331" r="168" fill="#D1A65F" fill-opacity=".15" filter="url(#shadow)"/>
+  <path d="M0 521c176-63 337-56 476 2 123 51 228 62 351 22 131-43 242-39 373 16v69H0v-109Z" fill="#142D38"/>
+
+  <rect x="76" y="76" width="174" height="36" rx="18" fill="#2D3C3D"/>
+  <circle cx="98" cy="94" r="5" fill="#D6B46F"/>
+  <text x="114" y="100" fill="#E8D5A8" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.7">INDIAN WATCHMAKING</text>
+  <text x="76" y="198" fill="#F4F1E9" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="-1">A new chapter</text>
+  <text x="76" y="255" fill="#F4F1E9" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="-1">in Indian watches.</text>
+  <rect x="78" y="282" width="102" height="5" rx="2.5" fill="#D6B46F"/>
+  <text x="78" y="331" fill="#B5C3C4" font-family="Arial,sans-serif" font-size="19">Heritage, local identity</text>
+  <text x="78" y="360" fill="#B5C3C4" font-family="Arial,sans-serif" font-size="19">and independent makers.</text>
+
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">
+    <rect x="78" y="410" width="102" height="38" rx="19" fill="#354344"/>
+    <text x="101" y="434" fill="#E8D5A8">HMT</text>
+    <rect x="192" y="410" width="126" height="38" rx="19" fill="#354344"/>
+    <text x="211" y="434" fill="#E8D5A8">MICROBRANDS</text>
+  </g>
+  <text x="78" y="548" fill="#87999C" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.3">DESIGN WITH A DISTINCTLY INDIAN STORY</text>
+
+  <rect x="625" y="77" width="501" height="476" rx="24" fill="#203443" stroke="#526872" stroke-opacity=".65"/>
+  <text x="662" y="118" fill="#C5D0CE" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">DETAILS THAT TELL A STORY</text>
+  <text x="1088" y="118" text-anchor="end" fill="#91A3A6" font-family="Arial,sans-serif" font-size="12">HOMEMADE / HOMEGROWN</text>
+
+  <path d="M870 133v36m0 231v46m-119-157h39m180 0h39" stroke="url(#steel)" stroke-width="31" stroke-linecap="round"/>
+  <path d="M870 128v45m0 229v45m-124-157h42m164 0h42" stroke="#D7DFDF" stroke-opacity=".4" stroke-width="2"/>
+  <circle cx="870" cy="284" r="112" fill="url(#steel)" stroke="#D5DFDE" stroke-width="3"/>
+  <circle cx="870" cy="284" r="91" fill="url(#dial)" stroke="#5E7072" stroke-width="3"/>
+  <circle cx="870" cy="284" r="80" stroke="#9E927A" stroke-opacity=".6"/>
+  <text x="870" y="218" text-anchor="middle" fill="#334449" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">BHARAT</text>
+  <text x="870" y="242" text-anchor="middle" fill="#435252" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">AUTOMATIC</text>
+  <path d="M870 284 836 255m34 29 22-48" stroke="#28393D" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="870" cy="284" r="6" fill="#AE7B3A"/>
+  <g fill="#4B5651">
+    <circle cx="870" cy="204" r="3"/><circle cx="910" cy="215" r="3"/><circle cx="939" cy="244" r="3"/>
+    <circle cx="950" cy="284" r="3"/><circle cx="939" cy="324" r="3"/><circle cx="910" cy="353" r="3"/>
+    <circle cx="870" cy="364" r="3"/><circle cx="830" cy="353" r="3"/><circle cx="801" cy="324" r="3"/>
+    <circle cx="790" cy="284" r="3"/><circle cx="801" cy="244" r="3"/><circle cx="830" cy="215" r="3"/>
+  </g>
+  <path d="M870 211v9m66 64h-9m-57 66v-9m-66-57h9" stroke="#9A713A" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="1061" cy="342" r="54" fill="#172A35" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="1061" cy="342" r="44" stroke="#D9C08D" stroke-opacity=".7"/>
+  <path d="M1061 306v36l24 15" stroke="#E8D5A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1061" cy="342" r="4" fill="#E8D5A8"/>
+  <path d="M1023 406h76" stroke="#778C90" stroke-width="2"/>
+  <text x="1061" y="431" text-anchor="middle" fill="#CAD3CF" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">CRAFT / CULTURE</text>
+
+  <rect x="672" y="449" width="400" height="62" rx="13" fill="#142632" stroke="#415762"/>
+  <circle cx="705" cy="480" r="16" fill="#334647"/>
+  <path d="M705 469v11l8 5" stroke="#E8D5A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="733" y="477" fill="#E7E8DE" font-family="Arial,sans-serif" font-size="14" font-weight="700">Heritage meets new makers</text>
+  <text x="733" y="496" fill="#9EAFAD" font-family="Arial,sans-serif" font-size="12">Distinct stories, different price points</text>
+</svg>

@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "javascript-array-methods-map-filter-reduce",
+    "title": "JavaScript Array Methods Explained: map(), filter(), and reduce()",
+    "description": "A practical guide to JavaScript's most useful array methods, with clear examples, chaining patterns, common mistakes, and tips for choosing the right method.",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "author": "Chirag Waghela",
+    "tags": ["Technical", "JavaScript", "Web Development"],
+    "coverImage": "/assets/img/blog/javascript-array-methods.svg",
+    "coverImageAlt": "A JavaScript code editor illustration showing map, filter, and reduce transforming an array",
+    "index": true,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When you work with lists in JavaScript, you often need to turn each item into something new, keep only the items that match a condition, or calculate one result from the whole list. The array methods map(), filter(), and reduce() handle those jobs clearly and make everyday tasks like rendering UI, searching data, and calculating totals easier to read."
+      },
+      {
+        "type": "paragraph",
+        "text": "The quickest way to choose is to ask what you want back: use map() for a new value for every item, filter() for a smaller array of matching items, and reduce() when you want to combine the items into one result."
+      },
+      {
+        "type": "heading",
+        "text": "Use map() to transform every item"
+      },
+      {
+        "type": "paragraph",
+        "text": "map() calls your callback once for each array item and returns a new array with the callback's result in the same position. It does not change the original array. Use it when the output should have one corresponding value for every input value."
+      },
+      {
+        "type": "code",
+        "text": "const users = [\n  { id: 1, name: \"Asha\", active: true },\n  { id: 2, name: \"Ravi\", active: false },\n  { id: 3, name: \"Mina\", active: true }\n];\n\nconst names = users.map((user) => user.name);\nconsole.log(names); // [\"Asha\", \"Ravi\", \"Mina\"]"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is useful for creating display labels, formatting values, or turning API records into the props a component needs. When you use curly braces in an arrow-function callback, remember to write return; without it, map() puts undefined in the result."
+      },
+      {
+        "type": "heading",
+        "text": "Use filter() to keep matching items"
+      },
+      {
+        "type": "paragraph",
+        "text": "filter() tests each item and returns a new array containing only the items for which the callback returns a truthy value. The original order is preserved, and the original array is not changed."
+      },
+      {
+        "type": "code",
+        "text": "const activeUsers = users.filter((user) => user.active);\nconsole.log(activeUsers);\n// [{ id: 1, name: \"Asha\", active: true },\n//  { id: 3, name: \"Mina\", active: true }]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use filter() for search results, visible products, permission checks, or any list where some records should be excluded. If no items match, it returns an empty array, so your UI can handle the no-results state explicitly."
+      },
+      {
+        "type": "heading",
+        "text": "Use reduce() to combine items into a result"
+      },
+      {
+        "type": "paragraph",
+        "text": "reduce() carries an accumulator through the array. Each callback receives the current accumulator and item, then returns the next accumulator. The second argument is the initial value; providing it makes the result predictable, including when the array is empty."
+      },
+      {
+        "type": "code",
+        "text": "const cart = [\n  { name: \"Notebook\", price: 8, quantity: 2 },\n  { name: \"Pen\", price: 3, quantity: 4 }\n];\n\nconst total = cart.reduce(\n  (sum, item) => sum + item.price * item.quantity,\n  0\n);\n\nconsole.log(total); // 28"
+      },
+      {
+        "type": "paragraph",
+        "text": "The accumulator does not have to be a number. It can be an object or another structure, which is useful for grouping or counting items. Still, prefer a simple loop or a chain of clearer methods if a reduce() callback becomes difficult to understand."
+      },
+      {
+        "type": "heading",
+        "text": "Combine methods for readable data flows"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can chain these methods when each step has one clear job. For example, filter out inactive users and then map the remaining users to the names you want to show:"
+      },
+      {
+        "type": "code",
+        "text": "const activeNames = users\n  .filter((user) => user.active)\n  .map((user) => user.name);\n\nconsole.log(activeNames); // [\"Asha\", \"Mina\"]"
+      },
+      {
+        "type": "paragraph",
+        "text": "The chain reads from top to bottom: keep active users, then select their names. This style is especially handy when preparing data for a list or dropdown in a frontend application."
+      },
+      {
+        "type": "heading",
+        "text": "Common mistakes to avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use map() when you need a transformed array; use forEach() when you only need to perform an action and do not need a returned array.",
+          "Make sure every map() callback returns a value. A callback with curly braces needs an explicit return statement.",
+          "Give reduce() an initial accumulator value, such as 0 for a sum or an empty object for grouping.",
+          "Avoid changing objects inside a map() or filter() callback. These methods return new arrays, but the objects inside them are still the same references unless you create copies.",
+          "Do not reach for reduce() just because it can do everything. A direct map(), filter(), or ordinary loop is often easier for another developer to follow."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Which method should you choose?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Choose map() when every item should produce one output item.",
+          "Choose filter() when you want to keep only items that pass a test.",
+          "Choose reduce() when many items need to become one accumulated result.",
+          "Choose find() when you need the first matching item, some() when you only need to know whether any item matches, and every() when all items must pass a test."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These methods are part of everyday JavaScript, not just interview questions. Start by choosing the result shape you need, keep each callback focused, and make sure your code handles empty arrays. With that habit, array transformations become easier to write, test, and review."
+      },
+      {
+        "type": "link",
+        "text": "MDN: Array.prototype.map()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+      },
+      {
+        "type": "link",
+        "text": "MDN: Array.prototype.filter()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter"
+      },
+      {
+        "type": "link",
+        "text": "MDN: Array.prototype.reduce()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce"
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="72" y1="34" x2="1092" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111B32"/>
+      <stop offset="1" stop-color="#080D19"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="626" y1="95" x2="1125" y2="532" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D2B47"/>
+      <stop offset="1" stop-color="#111A2B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="81" y1="373" x2="506" y2="373" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65E6C1"/>
+      <stop offset="1" stop-color="#8FC7FF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#7186A8" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="glow" x="735" y="130" width="457" height="457" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+  <circle cx="964" cy="355" r="155" fill="#33D6B0" fill-opacity=".2" filter="url(#glow)"/>
+  <path d="M0 0h1200v630H0z" stroke="#fff" stroke-opacity=".06"/>
+
+  <rect x="76" y="78" width="126" height="34" rx="17" fill="#173B3D"/>
+  <circle cx="96" cy="95" r="5" fill="#65E6C1"/>
+  <text x="111" y="101" fill="#A8F3DE" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">JAVASCRIPT</text>
+
+  <text x="76" y="205" fill="#F4F7FC" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Arrays,</text>
+  <text x="76" y="268" fill="#F4F7FC" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">made useful.</text>
+  <rect x="78" y="294" width="106" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="78" y="342" fill="#B5C2D8" font-family="Arial,sans-serif" font-size="20">Three everyday methods.</text>
+  <text x="78" y="371" fill="#B5C2D8" font-family="Arial,sans-serif" font-size="20">One clearer way to work with data.</text>
+
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">
+    <rect x="78" y="426" width="106" height="38" rx="19" fill="#173B3D"/>
+    <text x="101" y="450" fill="#83EAD0">MAP</text>
+    <rect x="195" y="426" width="118" height="38" rx="19" fill="#233451"/>
+    <text x="217" y="450" fill="#A8C8FF">FILTER</text>
+    <rect x="324" y="426" width="124" height="38" rx="19" fill="#34304C"/>
+    <text x="346" y="450" fill="#D0B8FF">REDUCE</text>
+  </g>
+  <text x="78" y="548" fill="#8291A9" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.4">A PRACTICAL FRONTEND GUIDE</text>
+
+  <rect x="578" y="76" width="548" height="478" rx="22" fill="url(#panel)" stroke="#566782" stroke-opacity=".55"/>
+  <path d="M579 137h546" stroke="#566782" stroke-opacity=".5"/>
+  <circle cx="608" cy="107" r="6" fill="#FF7185"/>
+  <circle cx="630" cy="107" r="6" fill="#FFC66D"/>
+  <circle cx="652" cy="107" r="6" fill="#65E6C1"/>
+  <text x="1067" y="112" text-anchor="end" fill="#8EA0BC" font-family="Arial,sans-serif" font-size="13">array-playground.js</text>
+
+  <text x="616" y="178" fill="#C5D1E4" font-family="Consolas,monospace" font-size="17">
+    <tspan fill="#CE9DFF">const</tspan><tspan> names = users</tspan>
+  </text>
+  <text x="616" y="210" fill="#C5D1E4" font-family="Consolas,monospace" font-size="17">
+    <tspan>  .</tspan><tspan fill="#65E6C1">filter</tspan><tspan>(user =&gt; user.active)</tspan>
+  </text>
+  <text x="616" y="242" fill="#C5D1E4" font-family="Consolas,monospace" font-size="17">
+    <tspan>  .</tspan><tspan fill="#8FC7FF">map</tspan><tspan>(user =&gt; user.name);</tspan>
+  </text>
+
+  <rect x="616" y="278" width="472" height="1" fill="#52627B" fill-opacity=".8"/>
+  <text x="616" y="312" fill="#91A2BC" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.3">INPUT</text>
+  <rect x="616" y="328" width="202" height="66" rx="12" fill="#111A2A" stroke="#465875"/>
+  <text x="636" y="356" fill="#A9B8CE" font-family="Consolas,monospace" font-size="14">[{ active: true,</text>
+  <text x="636" y="379" fill="#A9B8CE" font-family="Consolas,monospace" font-size="14">   name: "Asha" }]</text>
+  <path d="M831 361h49m-10-10 10 10-10 10" stroke="#65E6C1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="893" y="328" width="195" height="66" rx="12" fill="#123733" stroke="#408E7C"/>
+  <text x="913" y="354" fill="#8FE7D0" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">OUTPUT</text>
+  <text x="913" y="378" fill="#E2FFF6" font-family="Consolas,monospace" font-size="16">["Asha"]</text>
+
+  <rect x="616" y="425" width="144" height="78" rx="12" fill="#173B3D"/>
+  <text x="636" y="455" fill="#65E6C1" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">MAP</text>
+  <text x="636" y="480" fill="#D2E7E1" font-family="Arial,sans-serif" font-size="14">Transform</text>
+  <rect x="776" y="425" width="144" height="78" rx="12" fill="#21324C"/>
+  <text x="796" y="455" fill="#8FC7FF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">FILTER</text>
+  <text x="796" y="480" fill="#D5DFEF" font-family="Arial,sans-serif" font-size="14">Keep matches</text>
+  <rect x="936" y="425" width="152" height="78" rx="12" fill="#302B47"/>
+  <text x="956" y="455" fill="#D0B8FF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">REDUCE</text>
+  <text x="956" y="480" fill="#E4DDF2" font-family="Arial,sans-serif" font-size="14">Combine values</text>
+</svg>
