@@ -1,5 +1,5 @@
 import '../styles/Experience.css'
-import { experience } from '../data'
+import { experience } from '../data/data'
 import ProjectList from './ProjectList'
 
 const Experience = () => {

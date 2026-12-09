@@ -1,5 +1,5 @@
 import '../styles/About.css'
-import { about } from '../data'
+import { about } from '../data/data'
 
 const About = () => {
   return (

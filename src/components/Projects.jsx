@@ -1,5 +1,5 @@
 import "../styles/Projects.css";
-import { projects } from "../data";
+import { projects } from "../data/data";
 
 const Projects = () => {
   return (

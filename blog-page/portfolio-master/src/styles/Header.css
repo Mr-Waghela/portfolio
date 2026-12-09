@@ -1,0 +1,136 @@
+.portfolio-page header {
+  max-width: 100%;
+  padding: 0 20px;
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 0;
+  z-index: 99;
+}
+
+.portfolio-page .logo-trans {
+  width: 50px;
+  height: 50px;
+  display: block;
+  border: 5px solid #000;
+  position: relative;
+  transform: rotate(0deg);
+  transition: transform 0.4s ease-in-out;
+  flex-shrink: 0;
+}
+
+.portfolio-page .logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+  transition: transform 0.4s ease-in-out;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #000;
+}
+
+.portfolio-page .logo-trans:hover {
+  opacity: 1;
+  transform: rotate(-90deg);
+  transition: transform 0.8s ease-in-out;
+}
+
+.portfolio-page .logo-trans:hover .logo {
+  transform: translate(-50%, -50%) rotate(90deg);
+  transform-origin: center;
+}
+
+.portfolio-page nav {
+  width: 100%;
+  height: 71px;
+}
+
+.portfolio-page nav ul {
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+}
+
+.portfolio-page nav li {
+  display: inline-block;
+  margin: 10px;
+}
+
+.portfolio-page nav li a {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 10px;
+  position: relative;
+}
+
+.portfolio-page nav li a:hover {
+  outline: 0;
+  cursor: pointer;
+  color: #fff;
+}
+
+.portfolio-page nav li a:hover:after,
+.portfolio-page nav li a:hover:before {
+  outline: 0;
+  background-color: #425bb5;
+  -webkit-transition: all 0.5s ease 0s;
+  -moz-transition: all 0.5s ease 0s;
+  -ms-transition: all 0.5s ease 0s;
+  -o-transition: all 0.5s ease 0s;
+  transition: all 0.5s ease 0s;
+}
+
+.portfolio-page nav li a:after,
+.portfolio-page nav li a:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 3px;
+  height: 3px;
+}
+
+.portfolio-page nav li a:after,
+.portfolio-page nav li a:before {
+  -webkit-transition: all 0.5s ease 0s;
+  -moz-transition: all 0.5s ease 0s;
+  -ms-transition: all 0.5s ease 0s;
+  -o-transition: all 0.5s ease 0s;
+  transition: all 0.5s ease 0s;
+}
+
+.portfolio-page nav li a:hover:before {
+  width: 3px;
+  height: 100%;
+}
+
+.portfolio-page nav li a:hover:after {
+  width: 100%;
+  height: 3px;
+}
+
+.portfolio-page .bg-nav nav li a {
+  color: #000;
+}
+
+.portfolio-page .bg-nav {
+  background: #fff;
+  border-bottom: 1px solid #f3f3f3;
+  -webkit-box-shadow: 0 3px 14px -4px #000;
+  -moz-box-shadow: 0 3px 14px -4px #000;
+  box-shadow: 0 3px 14px -4px #000;
+}
+
+.portfolio-page .bg-nav .logo-trans {
+  border-color: #000;
+}
+
+.portfolio-page .bg-nav .logo {
+  color: #000;
+}

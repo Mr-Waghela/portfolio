@@ -1,7 +1,7 @@
 import "../styles/Banner.css"
 import Typewriter from 'typewriter-effect/dist/core';
 import { useEffect } from "react";
-import { bannerData } from '../data'
+import { bannerData } from '../data/data'
 import SocialIcon from "./SocialIcon";
 
 const Banner = () => {
