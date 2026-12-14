@@ -1,0 +1,396 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+  <title id="title">Swiss Watches vs Japanese Watches: What Are You Really Paying For?</title>
+  <desc id="desc">Side-by-side comparison of a classic Swiss luxury watch with rose gold case and brown leather strap versus a Japanese mechanical wristwatch with stainless steel bracelet.</desc>
+
+  <defs>
+    <!-- Split Background Gradients -->
+    <linearGradient id="swiss-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B0B11" />
+      <stop offset="60%" stop-color="#4A151F" />
+      <stop offset="100%" stop-color="#330D14" />
+    </linearGradient>
+
+    <linearGradient id="japan-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1B2E" />
+      <stop offset="60%" stop-color="#122C4A" />
+      <stop offset="100%" stop-color="#091726" />
+    </linearGradient>
+
+    <!-- Rose Gold Metallic Gradient -->
+    <linearGradient id="rose-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D7C4" />
+      <stop offset="30%" stop-color="#D99B78" />
+      <stop offset="70%" stop-color="#B06D49" />
+      <stop offset="100%" stop-color="#E8B89A" />
+    </linearGradient>
+
+    <linearGradient id="rose-gold-bezel" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE6D5" />
+      <stop offset="50%" stop-color="#C88460" />
+      <stop offset="100%" stop-color="#8C4F30" />
+    </linearGradient>
+
+    <!-- Stainless Steel Metallic Gradient -->
+    <linearGradient id="steel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="35%" stop-color="#CBD5E1" />
+      <stop offset="70%" stop-color="#64748B" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <linearGradient id="steel-bezel" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <!-- Watch Dial Gradients -->
+    <radialGradient id="cream-dial" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="75%" stop-color="#F3ECE0" />
+      <stop offset="100%" stop-color="#DFD3C3" />
+    </radialGradient>
+
+    <radialGradient id="snowflake-dial" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </radialGradient>
+
+    <!-- Brown Leather Gradient -->
+    <linearGradient id="leather-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E150B" />
+      <stop offset="25%" stop-color="#5C2D18" />
+      <stop offset="50%" stop-color="#70381F" />
+      <stop offset="75%" stop-color="#542714" />
+      <stop offset="100%" stop-color="#261007" />
+    </linearGradient>
+
+    <!-- Drop Shadow -->
+    <filter id="watch-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyan-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Left Half: Swiss Burgundy Background -->
+  <polygon points="0,0 645,0 555,630 0,630" fill="url(#swiss-bg)" />
+
+  <!-- Right Half: Japanese Navy Background -->
+  <polygon points="645,0 1200,0 1200,630 555,630" fill="url(#japan-bg)" />
+
+  <!-- Subtle Radial Ambient Light Behind Watches -->
+  <circle cx="310" cy="360" r="240" fill="url(#gold-glow)" />
+  <circle cx="890" cy="360" r="240" fill="url(#cyan-glow)" />
+
+  <!-- Swiss Alps Silhouette Decoration (Left) -->
+  <g fill="none" stroke="#D99B78" stroke-width="1.2" opacity="0.18">
+    <path d="M 20,380 L 75,305 L 110,340 L 155,280 L 210,360 L 245,335 L 290,380" />
+    <path d="M 155,280 L 142,315 L 158,310 L 172,322" />
+    <path d="M 75,305 L 65,330 L 80,326 L 92,336" />
+    <path d="M 15,395 Q 110,375 215,400" />
+    <path d="M 15,408 Q 115,388 220,413" />
+  </g>
+
+  <!-- Mount Fuji & Seigaiha Waves Decoration (Right) -->
+  <g fill="none" stroke="#7DD3FC" stroke-width="1.2" opacity="0.18">
+    <path d="M 960,365 Q 1035,345 1065,285 L 1095,285 Q 1125,345 1190,365" />
+    <path d="M 1054,306 L 1066,314 L 1078,304 L 1090,315 L 1104,305" />
+    <!-- Seigaiha Wave Arcs -->
+    <path d="M 1000,395 A 22,22 0 0 1 1044,395 A 22,22 0 0 1 1088,395 A 22,22 0 0 1 1132,395 A 22,22 0 0 1 1176,395" />
+    <path d="M 1022,410 A 22,22 0 0 1 1066,410 A 22,22 0 0 1 1110,410 A 22,22 0 0 1 1154,410" />
+  </g>
+
+  <!-- Diagonal Gold/Silver Center Divider -->
+  <line x1="645" y1="0" x2="555" y2="630" stroke="url(#rose-gold)" stroke-width="3" />
+  <line x1="649" y1="0" x2="559" y2="630" stroke="url(#steel-grad)" stroke-width="2" />
+
+  <!-- Outer Editorial Border Frame -->
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.28" />
+
+  <!-- Header Typography -->
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="72" fill="#FFFFFF" font-size="36" font-weight="700" letter-spacing="1.8">
+      SWISS WATCHES <tspan fill="#E8B89A" font-style="italic" font-size="30">vs</tspan> JAPANESE WATCHES
+    </text>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="425" y="88" width="350" height="28" rx="14" fill="#0F172A" fill-opacity="0.75" stroke="#D99B78" stroke-width="1" stroke-opacity="0.6" />
+    <text x="600" y="107" fill="#F8FAFC" font-size="12.5" font-weight="600" letter-spacing="2">
+      WHAT ARE YOU REALLY PAYING FOR?
+    </text>
+  </g>
+
+  <!-- Center VS Emblem -->
+  <g transform="translate(600, 335)" filter="url(#watch-shadow)">
+    <circle cx="0" cy="0" r="38" fill="#0F172A" stroke="url(#rose-gold)" stroke-width="3" />
+    <circle cx="0" cy="0" r="31" fill="none" stroke="url(#steel-grad)" stroke-width="1.5" />
+    <text x="0" y="10" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#F8FAFC" letter-spacing="1">VS</text>
+  </g>
+
+  <!-- ==================== LEFT SIDE: SWISS LUXURY WATCH ==================== -->
+  <!-- Swiss Shield Emblem & Badge -->
+  <g transform="translate(115, 165)">
+    <!-- Shield -->
+    <path d="M -22,-24 L 22,-24 L 22,2 C 22,18 0,28 0,28 C 0,28 -22,18 -22,2 Z" fill="#D32F2F" stroke="#F7D7C4" stroke-width="2" />
+    <!-- Swiss Cross -->
+    <rect x="-4" y="-13" width="8" height="22" fill="#FFFFFF" />
+    <rect x="-11" y="-6" width="22" height="8" fill="#FFFFFF" />
+    
+    <text x="0" y="50" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">SWISS MADE</text>
+    <text x="0" y="66" text-anchor="middle" fill="#E8B89A" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">LUXURY &amp; HERITAGE</text>
+  </g>
+
+  <!-- Swiss Dress Watch Illustration -->
+  <g transform="translate(310, 360)" filter="url(#watch-shadow)">
+    <!-- Top & Bottom Leather Straps -->
+    <path d="M -46,-175 L 46,-175 L 54,-92 L -54,-92 Z" fill="url(#leather-grad)" stroke="#261007" stroke-width="1.5" />
+    <path d="M -54,92 L 54,92 L 46,175 L -46,175 Z" fill="url(#leather-grad)" stroke="#261007" stroke-width="1.5" />
+    
+    <!-- Leather Stitching & Alligator Scale Lines -->
+    <g stroke="#8D4B2B" stroke-width="1" opacity="0.65">
+      <line x1="-40" y1="-170" x2="-47" y2="-96" stroke-dasharray="4 3" />
+      <line x1="40" y1="-170" x2="47" y2="-96" stroke-dasharray="4 3" />
+      <line x1="-47" y1="96" x2="-40" y2="170" stroke-dasharray="4 3" />
+      <line x1="47" y1="96" x2="40" y2="170" stroke-dasharray="4 3" />
+      <!-- Horizontal Scale Creases -->
+      <path d="M -38,-148 Q 0,-142 38,-148" fill="none" />
+      <path d="M -42,-122 Q 0,-116 42,-122" fill="none" />
+      <path d="M -42,122 Q 0,116 42,122" fill="none" />
+      <path d="M -38,148 Q 0,142 38,148" fill="none" />
+    </g>
+
+    <!-- Lugs -->
+    <path d="M -68,-68 L -55,-106 L -42,-106 L -45,-82 Z" fill="url(#rose-gold)" />
+    <path d="M 68,-68 L 55,-106 L 42,-106 L 45,-82 Z" fill="url(#rose-gold)" />
+    <path d="M -68,68 L -55,106 L -42,106 L -45,82 Z" fill="url(#rose-gold)" />
+    <path d="M 68,68 L 55,106 L 42,106 L 45,82 Z" fill="url(#rose-gold)" />
+
+    <!-- Crown -->
+    <rect x="96" y="-14" width="14" height="28" rx="4" fill="url(#rose-gold)" stroke="#8C4F30" stroke-width="1" />
+    <line x1="98" y1="-8" x2="109" y2="-8" stroke="#8C4F30" stroke-width="1.2" />
+    <line x1="98" y1="0" x2="109" y2="0" stroke="#8C4F30" stroke-width="1.2" />
+    <line x1="98" y1="8" x2="109" y2="8" stroke="#8C4F30" stroke-width="1.2" />
+
+    <!-- Outer Rose Gold Case -->
+    <circle cx="0" cy="0" r="100" fill="url(#rose-gold)" stroke="#8C4F30" stroke-width="1.5" />
+    <!-- Fluted Bezel Ring -->
+    <circle cx="0" cy="0" r="93" fill="url(#rose-gold-bezel)" stroke="#FFE6D5" stroke-width="1" />
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#8C4F30" stroke-width="3" stroke-dasharray="2 2.5" />
+
+    <!-- Cream Guilloche Dial -->
+    <circle cx="0" cy="0" r="84" fill="url(#cream-dial)" stroke="#B06D49" stroke-width="1.2" />
+    <!-- Subtle Guilloche Concentric Rings -->
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#D6C7B2" stroke-width="0.8" />
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#D6C7B2" stroke-width="0.8" />
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#D6C7B2" stroke-width="0.8" />
+
+    <!-- Roman Numerals -->
+    <g font-family="Georgia, serif" font-size="13" font-weight="700" fill="#2C1E16" text-anchor="middle">
+      <text x="0" y="-63">XII</text>
+      <text x="34" y="-54">I</text>
+      <text x="58" y="-30">II</text>
+      <text x="67" y="5">III</text>
+      <text x="58" y="40">IV</text>
+      <text x="34" y="64">V</text>
+      <text x="-34" y="64">VII</text>
+      <text x="-58" y="40">VIII</text>
+      <text x="-67" y="5">IX</text>
+      <text x="-58" y="-30">X</text>
+      <text x="-34" y="-54">XI</text>
+    </g>
+
+    <!-- Small Seconds Sub-dial at 6 o'clock -->
+    <g transform="translate(0, 44)">
+      <circle cx="0" cy="0" r="22" fill="#EAE0D0" stroke="#B06D49" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#9C8973" stroke-width="0.8" stroke-dasharray="1.5 3.2" />
+      <!-- Sub-dial Hand -->
+      <line x1="0" y1="4" x2="-9" y2="-10" stroke="#1E3A8A" stroke-width="1.5" stroke-linecap="round" />
+      <circle cx="0" cy="0" r="2" fill="#B06D49" />
+    </g>
+
+    <!-- SWISS MADE Dial Signature -->
+    <text x="0" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="5.5" font-weight="700" fill="#4A3525" letter-spacing="1">SWISS MADE</text>
+
+    <!-- Blued Steel Breguet Hands -->
+    <!-- Hour Hand -->
+    <g transform="rotate(-55)">
+      <line x1="0" y1="12" x2="0" y2="-46" stroke="#1D4ED8" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="0" cy="-32" r="4.5" fill="none" stroke="#1D4ED8" stroke-width="2" />
+    </g>
+    <!-- Minute Hand -->
+    <g transform="rotate(62)">
+      <line x1="0" y1="15" x2="0" y2="-68" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="0" cy="-50" r="4" fill="none" stroke="#1D4ED8" stroke-width="1.8" />
+    </g>
+    <!-- Center Pin -->
+    <circle cx="0" cy="0" r="4.5" fill="url(#rose-gold)" stroke="#1E3A8A" stroke-width="1" />
+  </g>
+
+  <!-- Swiss Callout Labels & Leader Lines -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">
+    <!-- Top Left Callout -->
+    <polyline points="205,365 175,365 160,395" fill="none" stroke="#D99B78" stroke-width="1.5" />
+    <circle cx="205" cy="365" r="3.5" fill="#D99B78" />
+    <text x="152" y="414" text-anchor="end">Artisanal</text>
+    <text x="152" y="431" text-anchor="end">Finishing</text>
+
+    <!-- Bottom Left Callout -->
+    <polyline points="235,470 195,515 172,515" fill="none" stroke="#D99B78" stroke-width="1.5" />
+    <circle cx="235" cy="470" r="3.5" fill="#D99B78" />
+    <text x="164" y="512" text-anchor="end">Heritage &amp;</text>
+    <text x="164" y="529" text-anchor="end">Prestige</text>
+
+    <!-- Top Right Callout -->
+    <polyline points="415,365 445,365 460,395" fill="none" stroke="#D99B78" stroke-width="1.5" />
+    <circle cx="415" cy="365" r="3.5" fill="#D99B78" />
+    <text x="468" y="412" text-anchor="start">Regulated</text>
+    <text x="468" y="429" text-anchor="start">Swiss Made (60%)</text>
+
+    <!-- Bottom Right Callout -->
+    <polyline points="385,470 425,515 448,515" fill="none" stroke="#D99B78" stroke-width="1.5" />
+    <circle cx="385" cy="470" r="3.5" fill="#D99B78" />
+    <text x="456" y="512" text-anchor="start">Mechanical</text>
+    <text x="456" y="529" text-anchor="start">Calibres</text>
+  </g>
+
+
+  <!-- ==================== RIGHT SIDE: JAPANESE MECHANICAL WATCH ==================== -->
+  <!-- Japan Crest Emblem & Badge -->
+  <g transform="translate(1085, 165)">
+    <!-- Scalloped Japanese Mon Crest -->
+    <circle cx="0" cy="0" r="24" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" />
+    <circle cx="0" cy="0" r="19" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3" />
+    <!-- Rising Sun Crimson Disc -->
+    <circle cx="0" cy="0" r="10.5" fill="#DC2626" />
+
+    <text x="0" y="50" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">JAPAN MADE</text>
+    <text x="0" y="66" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">PRECISION &amp; INNOVATION</text>
+  </g>
+
+  <!-- Japanese Stainless Steel Sports/Dress Watch Illustration -->
+  <g transform="translate(890, 360)" filter="url(#watch-shadow)">
+    <!-- Top & Bottom Three-Link Steel Bracelet -->
+    <g fill="url(#steel-grad)" stroke="#475569" stroke-width="1.2">
+      <!-- Top Links -->
+      <rect x="-46" y="-175" width="92" height="24" rx="3" />
+      <rect x="-49" y="-149" width="98" height="25" rx="3" />
+      <rect x="-52" y="-122" width="104" height="28" rx="3" />
+      <!-- Center Polished Link Accents (Top) -->
+      <rect x="-18" y="-175" width="36" height="24" fill="#F8FAFC" />
+      <rect x="-19" y="-149" width="38" height="25" fill="#F8FAFC" />
+      <rect x="-20" y="-122" width="40" height="28" fill="#F8FAFC" />
+
+      <!-- Bottom Links -->
+      <rect x="-52" y="94" width="104" height="28" rx="3" />
+      <rect x="-49" y="124" width="98" height="25" rx="3" />
+      <rect x="-46" y="151" width="92" height="24" rx="3" />
+      <!-- Center Polished Link Accents (Bottom) -->
+      <rect x="-20" y="94" width="40" height="28" fill="#F8FAFC" />
+      <rect x="-19" y="124" width="38" height="25" fill="#F8FAFC" />
+      <rect x="-18" y="151" width="36" height="24" fill="#F8FAFC" />
+    </g>
+
+    <!-- Sharp Zaratsu-Polished Angular Case & Lugs -->
+    <path d="M -68,-72 L -56,-106 L -44,-106 L -46,-85 L 46,-85 L 44,-106 L 56,-106 L 68,-72 L 88,-40 L 88,40 L 68,72 L 56,106 L 44,106 L 46,85 L -46,85 L -44,106 L -56,106 L -68,72 L -88,40 L -88,-40 Z" fill="url(#steel-grad)" stroke="#475569" stroke-width="1.5" />
+
+    <!-- Crown -->
+    <rect x="96" y="-15" width="14" height="30" rx="3" fill="url(#steel-grad)" stroke="#475569" stroke-width="1.2" />
+    <line x1="98" y1="-9" x2="109" y2="-9" stroke="#475569" stroke-width="1.2" />
+    <line x1="98" y1="-3" x2="109" y2="-3" stroke="#475569" stroke-width="1.2" />
+    <line x1="98" y1="3" x2="109" y2="3" stroke="#475569" stroke-width="1.2" />
+    <line x1="98" y1="9" x2="109" y2="9" stroke="#475569" stroke-width="1.2" />
+
+    <!-- Steel Bezel -->
+    <circle cx="0" cy="0" r="96" fill="url(#steel-bezel)" stroke="#334155" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="88" fill="#E2E8F0" stroke="#64748B" stroke-width="1" />
+
+    <!-- Textured Silver-White Dial -->
+    <circle cx="0" cy="0" r="84" fill="url(#snowflake-dial)" />
+    <!-- Outer Minute Track -->
+    <circle cx="0" cy="0" r="79" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="1 7.27" />
+
+    <!-- Faceted Baton Hour Markers -->
+    <g fill="url(#steel-grad)" stroke="#334155" stroke-width="0.8">
+      <!-- Double Baton at 12 -->
+      <rect x="-4.5" y="-74" width="3.8" height="16" />
+      <rect x="0.7" y="-74" width="3.8" height="16" />
+      <!-- Other Hour Batons -->
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(30)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(60)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(120)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(150)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(180)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(210)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(240)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(270)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(300)" />
+      <rect x="-2.2" y="-74" width="4.4" height="14" transform="rotate(330)" />
+    </g>
+
+    <!-- Framed Date Window at 3 o'clock -->
+    <g transform="translate(56, 0)">
+      <rect x="-12" y="-9" width="22" height="18" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" />
+      <text x="-1" y="5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F172A">8</text>
+    </g>
+
+    <!-- Dial Text -->
+    <text x="0" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="7" font-weight="700" fill="#334155" letter-spacing="1.2">AUTOMATIC</text>
+    <text x="0" y="75" text-anchor="middle" font-family="system-ui, sans-serif" font-size="5.5" font-weight="700" fill="#475569" letter-spacing="1">MADE IN JAPAN</text>
+
+    <!-- Razor-Sharp Dauphine Hands -->
+    <!-- Hour Hand -->
+    <g transform="rotate(-125)">
+      <polygon points="0,-52 5.5,0 0,10 -5.5,0" fill="#CBD5E1" stroke="#334155" stroke-width="0.8" />
+      <polygon points="0,-52 5.5,0 0,10" fill="#FFFFFF" />
+    </g>
+    <!-- Minute Hand -->
+    <g transform="rotate(52)">
+      <polygon points="0,-72 4.2,0 0,13 -4.2,0" fill="#CBD5E1" stroke="#334155" stroke-width="0.8" />
+      <polygon points="0,-72 4.2,0 0,13" fill="#FFFFFF" />
+    </g>
+    <!-- Tempered Blue Seconds Sweep Hand -->
+    <g transform="rotate(-110)">
+      <line x1="0" y1="20" x2="0" y2="-75" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+    <!-- Center Cap -->
+    <circle cx="0" cy="0" r="4.5" fill="#F8FAFC" stroke="#334155" stroke-width="1" />
+  </g>
+
+  <!-- Japanese Callout Labels & Leader Lines -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">
+    <!-- Top Left Callout -->
+    <polyline points="785,365 755,365 740,395" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="785" cy="365" r="3.5" fill="#38BDF8" />
+    <text x="732" y="412" text-anchor="end">Cutting-Edge</text>
+    <text x="732" y="429" text-anchor="end">Innovation</text>
+
+    <!-- Bottom Left Callout -->
+    <polyline points="815,470 775,515 752,515" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="815" cy="470" r="3.5" fill="#38BDF8" />
+    <text x="744" y="512" text-anchor="end">Unmatched Accuracy</text>
+    <text x="744" y="529" text-anchor="end">&amp; Durability</text>
+
+    <!-- Top Right Callout -->
+    <polyline points="995,365 1025,365 1040,395" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="995" cy="365" r="3.5" fill="#38BDF8" />
+    <text x="1048" y="412" text-anchor="start">Spring Drive &amp;</text>
+    <text x="1048" y="429" text-anchor="start">Precision Tech</text>
+
+    <!-- Bottom Right Callout -->
+    <polyline points="965,470 1005,515 1028,515" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="965" cy="470" r="3.5" fill="#38BDF8" />
+    <text x="1036" y="512" text-anchor="start">Dependable</text>
+    <text x="1036" y="529" text-anchor="start">Value-for-Money</text>
+  </g>
+</svg>
