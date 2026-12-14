@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+  <title id="title">Google's Year in Search 2026: What India Searched For Most</title>
+  <desc id="desc">Editorial vector illustration representing India's trending searches in 2026 across AI tools, cricket, entertainment, travel, and finance.</desc>
+
+  <defs>
+    <!-- Deep Dark Navy & Midnight Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C18" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131B2E" />
+    </linearGradient>
+
+    <!-- Saffron / Orange Glow (Top Left India Accent) -->
+    <radialGradient id="saffron-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9933" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FF9933" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Emerald Green Glow (Bottom Right India Accent) -->
+    <radialGradient id="green-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#138808" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#138808" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Center Blue AI Glow -->
+    <radialGradient id="blue-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Search Bar Gradient -->
+    <linearGradient id="search-pill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.98" />
+    </linearGradient>
+
+    <!-- AI Sparkle Gradient -->
+    <linearGradient id="ai-sparkle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+
+    <!-- Rising Trend Line Gradient -->
+    <linearGradient id="trend-stroke" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9933" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <!-- Rising Trend Area Fill -->
+    <linearGradient id="trend-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.94" />
+    </linearGradient>
+
+    <!-- Drop Shadow -->
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+
+    <!-- Subtle Glow Filter -->
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Dot Matrix Pattern -->
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Background & Dot Grid -->
+  <rect width="1200" height="630" fill="url(#bg-grad)" />
+  <rect width="1200" height="630" fill="url(#dots)" />
+
+  <!-- Ambient Color Glows -->
+  <circle cx="200" cy="180" r="280" fill="url(#saffron-glow)" />
+  <circle cx="600" cy="310" r="320" fill="url(#blue-glow)" />
+  <circle cx="1000" cy="480" r="280" fill="url(#green-glow)" />
+
+  <!-- Subtle Tricolor Accent Top Bar -->
+  <rect x="0" y="0" width="400" height="4" fill="#FF9933" />
+  <rect x="400" y="0" width="400" height="4" fill="#F8FAFC" opacity="0.85" />
+  <rect x="800" y="0" width="400" height="4" fill="#138808" />
+
+  <!-- Subtle Background Ashoka Chakra Motif Behind Center -->
+  <g transform="translate(600, 345)" stroke="#38BDF8" fill="none" opacity="0.07">
+    <circle cx="0" cy="0" r="210" stroke-width="3" />
+    <circle cx="0" cy="0" r="195" stroke-width="1" stroke-dasharray="4 8" />
+    <circle cx="0" cy="0" r="35" stroke-width="2" />
+    <line x1="-210" y1="0" x2="210" y2="0" stroke-width="1.5" />
+    <line x1="0" y1="-210" x2="0" y2="210" stroke-width="1.5" />
+    <line x1="-148" y1="-148" x2="148" y2="148" stroke-width="1.5" />
+    <line x1="-148" y1="148" x2="148" y2="-148" stroke-width="1.5" />
+  </g>
+
+  <!-- Rising Search Trend Curve Across Canvas -->
+  <path d="M 60,540 C 240,515 340,440 490,420 C 630,400 720,310 860,285 C 980,264 1060,210 1140,175 L 1140,580 L 60,580 Z" fill="url(#trend-area)" />
+  <path d="M 60,540 C 240,515 340,440 490,420 C 630,400 720,310 860,285 C 980,264 1060,210 1140,175" fill="none" stroke="url(#trend-stroke)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)" />
+
+  <!-- Trend Data Nodes Along Curve -->
+  <g filter="url(#glow)">
+    <circle cx="240" cy="500" r="5" fill="#FF9933" stroke="#0F172A" stroke-width="2" />
+    <circle cx="490" cy="420" r="6" fill="#38BDF8" stroke="#0F172A" stroke-width="2" />
+    <circle cx="860" cy="285" r="6" fill="#FBBF24" stroke="#0F172A" stroke-width="2" />
+    <circle cx="1140" cy="175" r="7" fill="#34D399" stroke="#0F172A" stroke-width="2" />
+  </g>
+
+  <!-- Header Title & Subtitle -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="72" fill="#FFFFFF" font-size="38" font-weight="800" letter-spacing="1">
+      YEAR IN SEARCH <tspan fill="#38BDF8">2026</tspan>
+    </text>
+    <rect x="445" y="88" width="310" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#FF9933" stroke-width="1" stroke-opacity="0.6" />
+    <text x="600" y="107" fill="#FDE68A" font-size="12" font-weight="700" letter-spacing="2.2">
+      WHAT INDIA SEARCHED FOR MOST
+    </text>
+  </g>
+
+  <!-- ==================== CENTERPIECE: GOOGLE SEARCH BAR + AI MODE ==================== -->
+  <g transform="translate(275, 145)" filter="url(#shadow)">
+    <!-- Main Search Pill Container -->
+    <rect x="0" y="0" width="650" height="68" rx="34" fill="url(#search-pill)" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7" />
+    
+    <!-- Google-Inspired 4-Color Search Magnifier Icon -->
+    <g transform="translate(36, 34)">
+      <circle cx="-2" cy="-2" r="12" fill="none" stroke="#4285F4" stroke-width="3.2" />
+      <path d="M -10,-10 A 12,12 0 0 1 6,-10" fill="none" stroke="#EA4335" stroke-width="3.2" />
+      <path d="M -10,6 A 12,12 0 0 1 -10,-10" fill="none" stroke="#FBBC05" stroke-width="3.2" />
+      <path d="M 6,6 A 12,12 0 0 1 -10,6" fill="none" stroke="#34A853" stroke-width="3.2" />
+      <line x1="7" y1="7" x2="15" y2="15" stroke="#4285F4" stroke-width="3.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Search Bar Query Text -->
+    <text x="68" y="40" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="500">
+      India Trending Searches 2026<tspan fill="#38BDF8" font-weight="700">|</tspan>
+    </text>
+
+    <!-- AI Mode Pill Button Inside Right of Search Bar -->
+    <g transform="translate(495, 13)">
+      <rect x="0" y="0" width="138" height="42" rx="21" fill="#172554" stroke="url(#ai-sparkle)" stroke-width="1.5" />
+      <!-- 4-Point AI Sparkle Star -->
+      <path d="M 24,11 Q 24,21 34,21 Q 24,21 24,31 Q 24,21 14,21 Q 24,21 24,11 Z" fill="url(#ai-sparkle)" />
+      <text x="44" y="26" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="14" font-weight="700">AI Mode</text>
+    </g>
+  </g>
+
+  <!-- ==================== 6 TRENDING CATEGORY CARDS (2 ROWS x 3 COLUMNS) ==================== -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" filter="url(#shadow)">
+
+    <!-- CARD 1: AI & Curiosity (Top Left) -->
+    <g transform="translate(75, 250)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#0C4A6E" />
+      <path d="M 42,29 Q 42,42 55,42 Q 42,42 42,55 Q 42,42 29,42 Q 42,42 42,29 Z" fill="#38BDF8" />
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="1.2">AI &amp; EVERYDAY TECH</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">Google AI Mode</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="142" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="91" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Trip Itineraries</text>
+      <rect x="172" y="82" width="138" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="241" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Python &amp; How-To</text>
+    </g>
+
+    <!-- CARD 2: Cricket & Live Sports (Top Center) -->
+    <g transform="translate(435, 250)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#34D399" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#064E3B" />
+      <!-- Cricket Ball Icon -->
+      <circle cx="42" cy="42" r="12" fill="#EF4444" stroke="#FCA5A5" stroke-width="1" />
+      <path d="M 33,35 Q 42,42 33,49 M 51,35 Q 42,42 51,49" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="2.5 2" />
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#34D399" font-size="12" font-weight="700" letter-spacing="1.2">CRICKET &amp; SPORTS</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">IPL &amp; WPL Fever</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="168" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="104" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Vaibhav Sooryavanshi</text>
+      <rect x="198" y="82" width="112" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="254" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Live Matches</text>
+    </g>
+
+    <!-- CARD 3: Entertainment & Music (Top Right) -->
+    <g transform="translate(795, 250)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#F472B6" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#500724" />
+      <!-- Play / Music Icon -->
+      <polygon points="37,32 52,42 37,52" fill="#F472B6" />
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#F472B6" font-size="12" font-weight="700" letter-spacing="1.2">ENTERTAINMENT &amp; MUSIC</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">Bairan (#1 Song)</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="136" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="88" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Dhurandhar</text>
+      <rect x="166" y="82" width="144" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="238" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">One Piece Anime</text>
+    </g>
+
+    <!-- CARD 4: Fashion & Memes (Bottom Left) -->
+    <g transform="translate(75, 425)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#A78BFA" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#2E1065" />
+      <!-- Sparkle / Trend Hashtag Icon -->
+      <text x="42" y="49" text-anchor="middle" fill="#C4B5FD" font-size="22" font-weight="800">#</text>
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#C4B5FD" font-size="12" font-weight="700" letter-spacing="1.2">POP CULTURE &amp; LOOKS</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">Memes &amp; Slang</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="148" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="94" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Clock It &amp; Ragebait</text>
+      <rect x="178" y="82" width="132" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="244" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Diwali Looks</text>
+    </g>
+
+    <!-- CARD 5: Gold, Silver & Markets (Bottom Center) -->
+    <g transform="translate(435, 425)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#FBBF24" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#451A03" />
+      <!-- Gold Ingot / Chart Icon -->
+      <polyline points="29,50 38,41 44,45 55,33" fill="none" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="48,33 55,33 55,40" fill="none" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#FBBF24" font-size="12" font-weight="700" letter-spacing="1.2">FINANCE &amp; NEWS</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">Gold &amp; Silver Rates</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="142" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="91" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Bullion Prices</text>
+      <rect x="172" y="82" width="138" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="241" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Election Results</text>
+    </g>
+
+    <!-- CARD 6: Travel & Food (Bottom Right) -->
+    <g transform="translate(795, 425)">
+      <rect x="0" y="0" width="330" height="145" rx="16" fill="url(#card-bg)" stroke="#FB923C" stroke-width="1.4" stroke-opacity="0.65" />
+      <!-- Icon Badge -->
+      <rect x="20" y="20" width="44" height="44" rx="12" fill="#431407" />
+      <!-- Location Pin / Mountain Icon -->
+      <path d="M 42,29 C 35,29 31,34 31,40 C 31,48 42,56 42,56 C 42,56 53,48 53,40 C 53,34 49,29 42,29 Z" fill="none" stroke="#FB923C" stroke-width="2.4" />
+      <circle cx="42" cy="40" r="3.5" fill="#FB923C" />
+      <!-- Category Tag -->
+      <text x="78" y="38" fill="#FB923C" font-size="12" font-weight="700" letter-spacing="1.2">TRAVEL &amp; LIFESTYLE</text>
+      <text x="78" y="58" fill="#FFFFFF" font-size="17" font-weight="700">Coorg, Spiti &amp; Food</text>
+      <!-- Trending Pills -->
+      <rect x="20" y="82" width="130" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="85" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Darjeeling Escapes</text>
+      <rect x="160" y="82" width="150" height="28" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="235" y="100" text-anchor="middle" fill="#CBD5E1" font-size="12" font-weight="600">Peri Peri Paratha</text>
+    </g>
+
+  </g>
+</svg>
