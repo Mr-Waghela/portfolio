@@ -1,0 +1,198 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Hidden Cost of the AI Boom</title>
+  <desc id="desc">An editorial illustration showing an AI data centre, electricity infrastructure, cooling water and environmental impact.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".58" stop-color="#0b2035"/>
+      <stop offset="1" stop-color="#102d3c"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39d6e7" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#087eaa" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop offset="0" stop-color="#152d43"/>
+      <stop offset=".5" stop-color="#27445a"/>
+      <stop offset="1" stop-color="#102438"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#70a8bd" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <ellipse cx="825" cy="480" rx="650" ry="300" fill="#1ac5db" opacity=".07" filter="url(#glow)"/>
+  <path d="M0 630 C260 570 430 680 700 625 S1160 570 1600 630 V900 H0Z" fill="#061321"/>
+  <path d="M0 675 C300 615 500 710 790 660 S1250 610 1600 675" fill="none" stroke="#2ed5e5" stroke-opacity=".22" stroke-width="2"/>
+
+  <!-- Electricity transmission lines -->
+  <g fill="none" stroke="#8db4c5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".7">
+    <path d="M1330 210 L1240 690 M1330 210 L1430 690"/>
+    <path d="M1270 355 H1390 M1255 435 H1405 M1245 520 H1415 M1235 610 H1425"/>
+    <path d="M1280 355 L1380 435 M1380 355 L1260 435"/>
+    <path d="M1260 435 L1400 520 M1400 435 L1250 520"/>
+    <path d="M1250 520 L1410 610 M1410 520 L1240 610"/>
+    <path d="M1240 690 L1430 690 M1240 355 H1430 M1255 285 H1405"/>
+  </g>
+
+  <g stroke="#41d6e7" stroke-width="3" fill="none" opacity=".8">
+    <path d="M0 250 C250 190 390 240 580 205 S970 165 1245 285"/>
+    <path d="M0 285 C260 225 400 275 590 240 S980 200 1270 355"/>
+    <path d="M0 320 C260 260 420 310 610 275 S1000 235 1255 435"/>
+  </g>
+
+  <!-- Data centre building -->
+  <path d="M170 330 L760 245 L1090 340 L1090 690 L170 690Z" fill="#0c1d30" stroke="#4b7187" stroke-width="3"/>
+  <path d="M170 330 L760 245 L1090 340 L510 430Z" fill="url(#metal)" stroke="#5a8296" stroke-width="3"/>
+  <path d="M510 430 L1090 340 L1090 690 L510 690Z" fill="#10283d" stroke="#3e657b" stroke-width="3"/>
+  <path d="M170 330 L510 430 L510 690 L170 690Z" fill="#0a192a" stroke="#3e657b" stroke-width="3"/>
+  <path d="M510 430 L1090 340" stroke="#70a2b7" stroke-opacity=".45" stroke-width="2"/>
+
+  <!-- Server rack 1 -->
+  <g transform="translate(245 405)">
+    <rect width="112" height="244" rx="7" fill="#07111e" stroke="#4b7a91" stroke-width="3"/>
+    <g fill="#17354b" stroke="#37657b" stroke-width="1.5">
+      <rect x="12" y="18" width="88" height="32" rx="3"/>
+      <rect x="12" y="61" width="88" height="32" rx="3"/>
+      <rect x="12" y="104" width="88" height="32" rx="3"/>
+      <rect x="12" y="147" width="88" height="32" rx="3"/>
+      <rect x="12" y="190" width="88" height="32" rx="3"/>
+    </g>
+    <g fill="#4ee0e8">
+      <circle cx="87" cy="29" r="3.5"/><circle cx="87" cy="72" r="3.5"/>
+      <circle cx="87" cy="115" r="3.5"/><circle cx="87" cy="158" r="3.5"/>
+      <circle cx="87" cy="201" r="3.5"/>
+    </g>
+    <g fill="#f1ad63">
+      <circle cx="87" cy="40" r="3.5"/><circle cx="87" cy="83" r="3.5"/>
+      <circle cx="87" cy="126" r="3.5"/><circle cx="87" cy="169" r="3.5"/>
+      <circle cx="87" cy="212" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Server rack 2 -->
+  <g transform="translate(385 428)">
+    <rect width="112" height="220" rx="7" fill="#07111e" stroke="#4b7a91" stroke-width="3"/>
+    <use href="#unused"/>
+    <g fill="#17354b" stroke="#37657b" stroke-width="1.5">
+      <rect x="12" y="18" width="88" height="32" rx="3"/>
+      <rect x="12" y="61" width="88" height="32" rx="3"/>
+      <rect x="12" y="104" width="88" height="32" rx="3"/>
+      <rect x="12" y="147" width="88" height="32" rx="3"/>
+    </g>
+    <g fill="#4ee0e8"><circle cx="87" cy="29" r="3.5"/><circle cx="87" cy="72" r="3.5"/><circle cx="87" cy="115" r="3.5"/><circle cx="87" cy="158" r="3.5"/></g>
+    <g fill="#f1ad63"><circle cx="87" cy="40" r="3.5"/><circle cx="87" cy="83" r="3.5"/><circle cx="87" cy="126" r="3.5"/><circle cx="87" cy="169" r="3.5"/></g>
+  </g>
+
+  <!-- Server rack 3 -->
+  <g transform="translate(575 447)">
+    <rect width="112" height="218" rx="7" fill="#07111e" stroke="#4b7a91" stroke-width="3"/>
+    <g fill="#17354b" stroke="#37657b" stroke-width="1.5">
+      <rect x="12" y="18" width="88" height="32" rx="3"/>
+      <rect x="12" y="61" width="88" height="32" rx="3"/>
+      <rect x="12" y="104" width="88" height="32" rx="3"/>
+      <rect x="12" y="147" width="88" height="32" rx="3"/>
+    </g>
+    <g fill="#4ee0e8"><circle cx="87" cy="29" r="3.5"/><circle cx="87" cy="72" r="3.5"/><circle cx="87" cy="115" r="3.5"/><circle cx="87" cy="158" r="3.5"/></g>
+    <g fill="#f1ad63"><circle cx="87" cy="40" r="3.5"/><circle cx="87" cy="83" r="3.5"/><circle cx="87" cy="126" r="3.5"/><circle cx="87" cy="169" r="3.5"/></g>
+  </g>
+
+  <!-- Server rack 4 -->
+  <g transform="translate(715 425)">
+    <rect width="112" height="240" rx="7" fill="#07111e" stroke="#4b7a91" stroke-width="3"/>
+    <g fill="#17354b" stroke="#37657b" stroke-width="1.5">
+      <rect x="12" y="18" width="88" height="32" rx="3"/>
+      <rect x="12" y="61" width="88" height="32" rx="3"/>
+      <rect x="12" y="104" width="88" height="32" rx="3"/>
+      <rect x="12" y="147" width="88" height="32" rx="3"/>
+      <rect x="12" y="190" width="88" height="32" rx="3"/>
+    </g>
+    <g fill="#4ee0e8"><circle cx="87" cy="29" r="3.5"/><circle cx="87" cy="72" r="3.5"/><circle cx="87" cy="115" r="3.5"/><circle cx="87" cy="158" r="3.5"/><circle cx="87" cy="201" r="3.5"/></g>
+    <g fill="#f1ad63"><circle cx="87" cy="40" r="3.5"/><circle cx="87" cy="83" r="3.5"/><circle cx="87" cy="126" r="3.5"/><circle cx="87" cy="169" r="3.5"/><circle cx="87" cy="212" r="3.5"/></g>
+  </g>
+
+  <!-- Server rack 5 -->
+  <g transform="translate(855 402)">
+    <rect width="112" height="263" rx="7" fill="#07111e" stroke="#4b7a91" stroke-width="3"/>
+    <g fill="#17354b" stroke="#37657b" stroke-width="1.5">
+      <rect x="12" y="18" width="88" height="32" rx="3"/>
+      <rect x="12" y="61" width="88" height="32" rx="3"/>
+      <rect x="12" y="104" width="88" height="32" rx="3"/>
+      <rect x="12" y="147" width="88" height="32" rx="3"/>
+      <rect x="12" y="190" width="88" height="32" rx="3"/>
+    </g>
+    <g fill="#4ee0e8"><circle cx="87" cy="29" r="3.5"/><circle cx="87" cy="72" r="3.5"/><circle cx="87" cy="115" r="3.5"/><circle cx="87" cy="158" r="3.5"/><circle cx="87" cy="201" r="3.5"/></g>
+    <g fill="#f1ad63"><circle cx="87" cy="40" r="3.5"/><circle cx="87" cy="83" r="3.5"/><circle cx="87" cy="126" r="3.5"/><circle cx="87" cy="169" r="3.5"/><circle cx="87" cy="212" r="3.5"/></g>
+  </g>
+
+  <!-- Cooling pipes -->
+  <g fill="none" stroke="#39d7e8" stroke-width="10" stroke-linecap="round" opacity=".85">
+    <path d="M1000 395 H1140 V520 H1210"/>
+    <path d="M1000 445 H1100 V570 H1195"/>
+  </g>
+
+  <!-- Cooling water tank -->
+  <g fill="#0c3145" stroke="#43cddd" stroke-width="3">
+    <rect x="1130" y="500" width="120" height="150" rx="14"/>
+    <path d="M1147 540 Q1190 520 1233 540 V632 H1147Z" fill="url(#water)" stroke="none"/>
+  </g>
+  <g fill="none" stroke="#74f0f1" stroke-width="3">
+    <path d="M1150 555 Q1170 540 1190 555 T1230 555"/>
+    <path d="M1150 580 Q1170 565 1190 580 T1230 580"/>
+  </g>
+
+  <!-- Heat -->
+  <g fill="none" stroke="#f0a85a" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <path d="M300 360 C275 330 315 305 292 275"/>
+    <path d="M345 350 C320 320 360 295 337 265"/>
+    <path d="M390 345 C365 315 405 290 382 260"/>
+  </g>
+
+  <!-- Energy bolt -->
+  <path d="M1020 210 l-28 58 h28 l-16 48 55-72 h-30 l18-34Z" fill="#f2b66d"/>
+
+  <!-- Cooling vapour -->
+  <g fill="none" stroke="#66dce8" stroke-width="5" opacity=".65">
+    <path d="M1155 485 C1125 450 1160 430 1145 400"/>
+    <path d="M1190 485 C1160 450 1195 430 1180 400"/>
+    <path d="M1220 485 C1190 450 1225 430 1210 400"/>
+  </g>
+
+  <!-- Trees -->
+  <g>
+    <path d="M145 690 V620 M145 645 L120 625 M145 650 L170 625" stroke="#5eaa8a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="145" cy="605" r="32" fill="#1a725f"/>
+    <circle cx="120" cy="620" r="22" fill="#22836a"/>
+    <circle cx="169" cy="621" r="23" fill="#176c59"/>
+    <path d="M1330 690 V635" stroke="#5eaa8a" stroke-width="7"/>
+    <circle cx="1330" cy="617" r="30" fill="#1b725e"/>
+    <circle cx="1308" cy="630" r="20" fill="#22836a"/>
+    <circle cx="1352" cy="630" r="20" fill="#176c59"/>
+  </g>
+
+  <!-- Data network particles -->
+  <g fill="#55dce8" opacity=".8">
+    <circle cx="205" cy="180" r="4"/>
+    <circle cx="240" cy="155" r="3"/>
+    <circle cx="280" cy="190" r="5"/>
+    <circle cx="1040" cy="150" r="4"/>
+    <circle cx="1080" cy="175" r="3"/>
+    <circle cx="1120" cy="140" r="5"/>
+  </g>
+  <g stroke="#4bd8e6" stroke-opacity=".3" fill="none">
+    <path d="M205 180 L240 155 L280 190"/>
+    <path d="M1040 150 L1080 175 L1120 140"/>
+  </g>
+
+  <!-- Border -->
+  <rect x="48" y="48" width="1504" height="804" rx="18" fill="none" stroke="#7ca8bb" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M80 112 H320 M1280 788 H1520" stroke="#45d6e4" stroke-width="3" opacity=".65"/>
+</svg>
