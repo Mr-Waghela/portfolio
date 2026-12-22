@@ -116,8 +116,13 @@ function BlogCard({ post }) {
 function BlogIndex() {
   const [query, setQuery] = useState("");
   const normalizedQuery = query.trim().toLowerCase();
-  const filteredPosts = blogData.posts.filter((post) => {
-    const searchable = [post.title, post.description, ...post.tags].join(" ").toLowerCase();
+  const filteredPosts = [...blogData.posts]
+  .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+  .filter((post) => {
+    const searchable = [post.title, post.description, ...post.tags]
+      .join(" ")
+      .toLowerCase();
+
     return searchable.includes(normalizedQuery);
   });
 
